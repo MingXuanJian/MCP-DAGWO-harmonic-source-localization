@@ -1,0 +1,29 @@
+{
+  "ReleaseHash": "c036317b0d58a86bbd3cda566cb04143e1b8745a03d70719a4d2571a5e8288d3",
+  "Profile": "formal",
+  "Algorithm": "V5-S1 + original-S2 + ContinuedGuard-S3",
+  "SourcePackage": "D:\\MCP测试\\MCP_DAGWO_Final_Research_Project\\07_RUN_SCRIPTS\\CONTINUED_GUARD_RERUN_20261124",
+  "Repetitions": 30,
+  "StartsPerInput": 30,
+  "QuickBudget": [
+    1,
+    12,
+    15
+  ],
+  "AblationNetworks": [
+    "IEEE33",
+    "IEEE69"
+  ],
+  "AblationArms": [
+    "000",
+    "100",
+    "010",
+    "001",
+    "111"
+  ],
+  "OldFORMALOverwrite": false,
+  "SearchOrigin": "new computations in candidate batch; same inputs shared between stages",
+  "NoTruthInSolver": true,
+  "RankingIncludesRuntime": false,
+  "Timing": "compute components exclude checkpoint I/O, evaluation, and shared input preparation; shared searches retain original measured component time"
+}

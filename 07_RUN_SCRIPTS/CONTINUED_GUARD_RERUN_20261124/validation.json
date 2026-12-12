@@ -1,0 +1,16 @@
+{
+  "OriginalBudgetSearchReproduced": 4,
+  "ArchivedContinuedGuardExact": 4,
+  "S3MaxError": 0,
+  "PartialStartResumeExact": true,
+  "CompletedStartNotRerun": true,
+  "ChangedOptionsRejected": true,
+  "SmokeJobsVerified": 16,
+  "RecomputedMetrics": 38,
+  "ReleaseHash": "c036317b0d58a86bbd3cda566cb04143e1b8745a03d70719a4d2571a5e8288d3",
+  "CompletedSmokeResumeNewSearches": 0,
+  "FormalPreflightExpectedRecords": 2580,
+  "FormalRecordsRun": 0,
+  "FormalSolverFrozenFilesUnchanged": 34,
+  "PackagedFilesHashed": 168
+}

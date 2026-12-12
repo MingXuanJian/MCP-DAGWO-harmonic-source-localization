@@ -1,0 +1,77 @@
+{
+  "release_hash": "c036317b0d58a86bbd3cda566cb04143e1b8745a03d70719a4d2571a5e8288d3",
+  "tag": "formal-c036317b0d58",
+  "source_files": 5024,
+  "trial_mat_records": 2580,
+  "search_archive_mat_files": 2340,
+  "total_uncompressed_bytes": 5675605625,
+  "raw_csv_files": 16,
+  "method_result_rows": 15060,
+  "method_condition_groups": 502,
+  "archive_encoding": "ZIP_STORED; source file bytes unchanged",
+  "assets": [
+    {
+      "name": "formal-c036317b0d58-01_main.zip",
+      "bytes": 242237705,
+      "sha256": "aec70adc14c7e08b83b8d48e7a8bcbfb01065b0c9d5c5f1b9d520df797c3d5e7",
+      "files": 138,
+      "download_url": "https://github.com/MingXuanJian/MCP-DAGWO-harmonic-source-localization/releases/download/formal-c036317b0d58/formal-c036317b0d58-01_main.zip"
+    },
+    {
+      "name": "formal-c036317b0d58-02_measurement.zip",
+      "bytes": 863626336,
+      "sha256": "24b4918f0e7576ea25bbefa88dd09bef518318253f80c7e63c3479e737b1bddd",
+      "files": 438,
+      "download_url": "https://github.com/MingXuanJian/MCP-DAGWO-harmonic-source-localization/releases/download/formal-c036317b0d58/formal-c036317b0d58-02_measurement.zip"
+    },
+    {
+      "name": "formal-c036317b0d58-03_snr.zip",
+      "bytes": 1127352311,
+      "sha256": "5b53cba467f8239db684971d7969a7ba783d3ea057e0e360ebee2f705d255694",
+      "files": 558,
+      "download_url": "https://github.com/MingXuanJian/MCP-DAGWO-harmonic-source-localization/releases/download/formal-c036317b0d58/formal-c036317b0d58-03_snr.zip"
+    },
+    {
+      "name": "formal-c036317b0d58-04_ablation.zip",
+      "bytes": 26577079,
+      "sha256": "4062345f2479b95309c0ab507bf1f9e61c6f36898a86e8b47cf9fdffa1e153d6",
+      "files": 72,
+      "download_url": "https://github.com/MingXuanJian/MCP-DAGWO-harmonic-source-localization/releases/download/formal-c036317b0d58/formal-c036317b0d58-04_ablation.zip"
+    },
+    {
+      "name": "formal-c036317b0d58-05_parameter.zip",
+      "bytes": 1556014428,
+      "sha256": "d209adb693140125943f295cf80d562952683f6e89caa81c2a34b03eb3e4ad37",
+      "files": 1092,
+      "download_url": "https://github.com/MingXuanJian/MCP-DAGWO-harmonic-source-localization/releases/download/formal-c036317b0d58/formal-c036317b0d58-05_parameter.zip"
+    },
+    {
+      "name": "formal-c036317b0d58-06_lsr.zip",
+      "bytes": 89155545,
+      "sha256": "109215e383f5134eb66680f26b31a9d7b63151a3ad5ec204209e01f4a64dff80",
+      "files": 72,
+      "download_url": "https://github.com/MingXuanJian/MCP-DAGWO-harmonic-source-localization/releases/download/formal-c036317b0d58/formal-c036317b0d58-06_lsr.zip"
+    },
+    {
+      "name": "formal-c036317b0d58-07_sourcecount.zip",
+      "bytes": 540079953,
+      "sha256": "22b525be45007784ca01a4ad2976e31d087b3062b96287a73cd4c51e8f7cd816",
+      "files": 306,
+      "download_url": "https://github.com/MingXuanJian/MCP-DAGWO-harmonic-source-localization/releases/download/formal-c036317b0d58/formal-c036317b0d58-07_sourcecount.zip"
+    },
+    {
+      "name": "formal-c036317b0d58-_search.zip",
+      "bytes": 1223877742,
+      "sha256": "ee139eaba3ea73806fea59403245c7cb05e49ec5e26545651d01c6a29742620a",
+      "files": 2340,
+      "download_url": "https://github.com/MingXuanJian/MCP-DAGWO-harmonic-source-localization/releases/download/formal-c036317b0d58/formal-c036317b0d58-_search.zip"
+    },
+    {
+      "name": "formal-c036317b0d58-metadata.zip",
+      "bytes": 7849442,
+      "sha256": "81229182f0c1716175a5bccff09800de34bef38efdf2fb1db761a46fb3bd767e",
+      "files": 8,
+      "download_url": "https://github.com/MingXuanJian/MCP-DAGWO-harmonic-source-localization/releases/download/formal-c036317b0d58/formal-c036317b0d58-metadata.zip"
+    }
+  ]
+}

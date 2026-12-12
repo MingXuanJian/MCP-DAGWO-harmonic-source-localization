@@ -1,0 +1,124 @@
+FROZEN CANDIDATE: c036317b0d58a86bbd3cda566cb04143e1b8745a03d70719a4d2571a5e8288d3
+OUTPUT: D:\MCP测试\MCP_DAGWO_Final_Research_Project\04_RESULTS\QUICK_CANDIDATE\CG_c036317b0d58
+
+[main/IEEE33] condition 1/1, rep 1/1: M020_SNR040_K05_L01500_G04
+  IEEE33 M020_SNR040_K05_L01500_G04 rep001 S1S2=11 start 01/01 objective=0.00918989589 0.21s
+COMPLETE main / IEEE33
+Candidate records: 1/16; directory: D:\MCP测试\MCP_DAGWO_Final_Research_Project\04_RESULTS\QUICK_CANDIDATE\CG_c036317b0d58
+
+[main/IEEE69] condition 1/1, rep 1/1: M035_SNR040_K05_L01500_G04
+  IEEE69 M035_SNR040_K05_L01500_G04 rep001 S1S2=11 start 01/01 objective=0.00892526978 0.04s
+COMPLETE main / IEEE69
+Candidate records: 2/16; directory: D:\MCP测试\MCP_DAGWO_Final_Research_Project\04_RESULTS\QUICK_CANDIDATE\CG_c036317b0d58
+
+[main/IEEE123] condition 1/1, rep 1/1: M055_SNR040_K05_L01500_G04
+  IEEE123 M055_SNR040_K05_L01500_G04 rep001 S1S2=11 start 01/01 objective=0.00261061676 0.04s
+COMPLETE main / IEEE123
+Candidate records: 3/16; directory: D:\MCP测试\MCP_DAGWO_Final_Research_Project\04_RESULTS\QUICK_CANDIDATE\CG_c036317b0d58
+
+[ablation/IEEE33] condition 1/1, rep 1/1: M014_SNR040_K05_L01500_G04
+  IEEE33 M014_SNR040_K05_L01500_G04 rep001 S1S2=00 start 01/01 objective=0.0043011956 0.02s
+  IEEE33 M014_SNR040_K05_L01500_G04 rep001 S1S2=10 start 01/01 objective=0.00483772531 0.02s
+  IEEE33 M014_SNR040_K05_L01500_G04 rep001 S1S2=01 start 01/01 objective=0.0143867281 0.01s
+  IEEE33 M014_SNR040_K05_L01500_G04 rep001 S1S2=11 start 01/01 objective=0.00864825969 0.01s
+COMPLETE ablation / IEEE33
+Candidate records: 4/16; directory: D:\MCP测试\MCP_DAGWO_Final_Research_Project\04_RESULTS\QUICK_CANDIDATE\CG_c036317b0d58
+
+[ablation/IEEE69] condition 1/1, rep 1/1: M035_SNR040_K05_L01500_G04
+  IEEE69 M035_SNR040_K05_L01500_G04 rep001 S1S2=00 start 01/01 objective=0.0147427063 0.01s
+  IEEE69 M035_SNR040_K05_L01500_G04 rep001 S1S2=10 start 01/01 objective=0.00934825941 0.01s
+  IEEE69 M035_SNR040_K05_L01500_G04 rep001 S1S2=01 start 01/01 objective=0.0119067807 0.01s
+COMPLETE ablation / IEEE69
+Candidate records: 5/16; directory: D:\MCP测试\MCP_DAGWO_Final_Research_Project\04_RESULTS\QUICK_CANDIDATE\CG_c036317b0d58
+
+[measurement/IEEE33] condition 1/1, rep 1/1: M012_SNR040_K05_L01500_G04
+  IEEE33 M012_SNR040_K05_L01500_G04 rep001 S1S2=11 start 01/01 objective=0.0102481513 0.01s
+COMPLETE measurement / IEEE33
+Candidate records: 6/16; directory: D:\MCP测试\MCP_DAGWO_Final_Research_Project\04_RESULTS\QUICK_CANDIDATE\CG_c036317b0d58
+
+[measurement/IEEE69] condition 1/1, rep 1/1: M016_SNR040_K05_L01500_G04
+  IEEE69 M016_SNR040_K05_L01500_G04 rep001 S1S2=11 start 01/01 objective=0.00908173909 0.01s
+COMPLETE measurement / IEEE69
+Candidate records: 7/16; directory: D:\MCP测试\MCP_DAGWO_Final_Research_Project\04_RESULTS\QUICK_CANDIDATE\CG_c036317b0d58
+
+[measurement/IEEE123] condition 1/1, rep 1/1: M035_SNR040_K05_L01500_G04
+  IEEE123 M035_SNR040_K05_L01500_G04 rep001 S1S2=11 start 01/01 objective=0.00599513339 0.02s
+COMPLETE measurement / IEEE123
+Candidate records: 8/16; directory: D:\MCP测试\MCP_DAGWO_Final_Research_Project\04_RESULTS\QUICK_CANDIDATE\CG_c036317b0d58
+
+[snr/IEEE33] condition 1/1, rep 1/1: M020_SNR010_K05_L01500_G04
+  IEEE33 M020_SNR010_K05_L01500_G04 rep001 S1S2=11 start 01/01 objective=0.0806891522 0.01s
+COMPLETE snr / IEEE33
+Candidate records: 9/16; directory: D:\MCP测试\MCP_DAGWO_Final_Research_Project\04_RESULTS\QUICK_CANDIDATE\CG_c036317b0d58
+
+[snr/IEEE69] condition 1/1, rep 1/1: M035_SNR010_K05_L01500_G04
+  IEEE69 M035_SNR010_K05_L01500_G04 rep001 S1S2=11 start 01/01 objective=0.0846810055 0.02s
+COMPLETE snr / IEEE69
+Candidate records: 10/16; directory: D:\MCP测试\MCP_DAGWO_Final_Research_Project\04_RESULTS\QUICK_CANDIDATE\CG_c036317b0d58
+
+[snr/IEEE123] condition 1/1, rep 1/1: M055_SNR010_K05_L01500_G04
+  IEEE123 M055_SNR010_K05_L01500_G04 rep001 S1S2=11 start 01/01 objective=0.107576559 0.03s
+COMPLETE snr / IEEE123
+Candidate records: 11/16; directory: D:\MCP测试\MCP_DAGWO_Final_Research_Project\04_RESULTS\QUICK_CANDIDATE\CG_c036317b0d58
+
+[parameter/IEEE33] condition 1/1, rep 1/1: M014_SNR040_K05_L01500_G02
+  IEEE33 M014_SNR040_K05_L01500_G02 rep001 S1S2=11 start 01/01 objective=0.00861029148 0.01s
+COMPLETE parameter / IEEE33
+Candidate records: 12/16; directory: D:\MCP测试\MCP_DAGWO_Final_Research_Project\04_RESULTS\QUICK_CANDIDATE\CG_c036317b0d58
+
+[parameter/IEEE123] condition 1/1, rep 1/1: M055_SNR040_K05_L01500_G02
+  IEEE123 M055_SNR040_K05_L01500_G02 rep001 S1S2=11 start 01/01 objective=0.00260083727 0.03s
+COMPLETE parameter / IEEE123
+Candidate records: 13/16; directory: D:\MCP测试\MCP_DAGWO_Final_Research_Project\04_RESULTS\QUICK_CANDIDATE\CG_c036317b0d58
+
+[sourcecount/IEEE33] condition 1/1, rep 1/1: M020_SNR040_K01_L01500_G04
+  IEEE33 M020_SNR040_K01_L01500_G04 rep001 S1S2=11 start 01/01 objective=0.00687453512 0.01s
+COMPLETE sourcecount / IEEE33
+Candidate records: 14/16; directory: D:\MCP测试\MCP_DAGWO_Final_Research_Project\04_RESULTS\QUICK_CANDIDATE\CG_c036317b0d58
+
+[lsr/IEEE33] condition 1/1, rep 1/1: M014_SNR040_K05_L01500_G04
+COMPLETE lsr / IEEE33
+Candidate records: 15/16; directory: D:\MCP测试\MCP_DAGWO_Final_Research_Project\04_RESULTS\QUICK_CANDIDATE\CG_c036317b0d58
+
+[lsr/IEEE123] condition 1/1, rep 1/1: M055_SNR040_K05_L01500_G04
+COMPLETE lsr / IEEE123
+Candidate records: 16/16; directory: D:\MCP测试\MCP_DAGWO_Final_Research_Project\04_RESULTS\QUICK_CANDIDATE\CG_c036317b0d58
+        Stage         Network     Expected    Completed    Complete
+    _____________    _________    ________    _________    ________
+
+    "main"           "IEEE33"        1            1         true   
+    "main"           "IEEE69"        1            1         true   
+    "main"           "IEEE123"       1            1         true   
+    "ablation"       "IEEE33"        1            1         true   
+    "ablation"       "IEEE69"        1            1         true   
+    "measurement"    "IEEE33"        1            1         true   
+    "measurement"    "IEEE69"        1            1         true   
+    "measurement"    "IEEE123"       1            1         true   
+    "snr"            "IEEE33"        1            1         true   
+    "snr"            "IEEE69"        1            1         true   
+    "snr"            "IEEE123"       1            1         true   
+    "parameter"      "IEEE33"        1            1         true   
+    "parameter"      "IEEE123"       1            1         true   
+    "sourcecount"    "IEEE33"        1            1         true   
+    "lsr"            "IEEE33"        1            1         true   
+    "lsr"            "IEEE123"       1            1         true   
+
+Candidate records: 16/16; directory: D:\MCP测试\MCP_DAGWO_Final_Research_Project\04_RESULTS\QUICK_CANDIDATE\CG_c036317b0d58
+ALL CANDIDATE EXPERIMENTS COMPLETE. Original FORMAL has not been replaced.
+  IEEE33 M014_SNR040_K05_L01500_G04 rep001 S1S2=11 start 01/01 objective=0.000185407105 5.94s
+  IEEE33 M020_SNR040_K05_L01500_G04 rep001 S1S2=11 start 01/01 objective=0.000446686567 4.15s
+  IEEE69 M035_SNR040_K05_L01500_G04 rep001 S1S2=11 start 01/01 objective=0.000229790458 9.79s
+  IEEE123 M055_SNR040_K05_L01500_G04 rep001 S1S2=11 start 01/01 objective=0.000257743843 11.58s
+  IEEE33 M014_SNR040_K05_L01500_G04 rep001 S1S2=11 start 01/02 objective=0.00864825969 0.03s
+  IEEE33 M014_SNR040_K05_L01500_G04 rep001 S1S2=11 start 02/02 objective=0.0142178808 0.03s
+  IEEE33 M014_SNR040_K05_L01500_G04 rep001 S1S2=11 start 02/02 objective=0.0142178808 0.02s
+    OriginalBudgetSearchReproduced: 4
+       ArchivedContinuedGuardExact: 4
+                        S3MaxError: 0
+           PartialStartResumeExact: 1
+            CompletedStartNotRerun: 1
+            ChangedOptionsRejected: 1
+                 SmokeJobsVerified: 16
+                 RecomputedMetrics: 38
+                       ReleaseHash: 'c036317b0d58a86bbd3cda566cb04143e1b8745a03d70719a4d2571a5e8288d3'
+

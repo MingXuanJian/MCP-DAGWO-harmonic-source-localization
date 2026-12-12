@@ -1,0 +1,58 @@
+\begingroup
+\small
+\setlength{\tabcolsep}{2pt}
+\renewcommand{\arraystretch}{1.12}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{28mm}>{\raggedright\arraybackslash}p{32mm}>{\raggedright\arraybackslash}p{32mm}>{\raggedright\arraybackslash}p{19mm}>{\raggedright\arraybackslash}p{17mm}>{\raggedright\arraybackslash}p{26mm}@{}}
+\caption{Computation time and exact support recovery in the four main conditions}\label{tab:resultA12}\\
+\toprule
+Condition & Method & Time (s) & Exact count & Exact (\%) & Wilson 95\% CI (\%) \\
+\midrule
+\endfirsthead
+\multicolumn{6}{l}{\tablename\ \thetable\ (continued)}\\
+\toprule
+Condition & Method & Time (s) & Exact count & Exact (\%) & Wilson 95\% CI (\%) \\
+\midrule
+\endhead
+\midrule
+\multicolumn{6}{r}{Continued on next page}\\
+\endfoot
+\bottomrule
+\endlastfoot
+IEEE33 M20 & MCP-DAGWO & 67.61 $\pm$ 6.39 & 22/30 & 73.33 & 55.55 to 85.82 \\
+IEEE33 M20 & MCP-DAGWO-raw & 67.47 $\pm$ 6.34 & 4/30 & 13.33 & 5.31 to 29.68 \\
+IEEE33 M20 & GWO-MCP & 20.92 $\pm$ 1.54 & 9/30 & 30.00 & 16.66 to 47.88 \\
+IEEE33 M20 & OMP & 0.008434 $\pm$ 0.012 & 0/30 & 0.00 & 0.00 to 11.35 \\
+IEEE33 M20 & FISTA-LASSO & 0.001209 $\pm$ 0.000996 & 30/30 & 100.00 & 88.65 to 100.00 \\
+IEEE33 M20 & Elastic-Net & 0.001334 $\pm$ 0.00159 & 30/30 & 100.00 & 88.65 to 100.00 \\
+IEEE33 M20 & PSO-MCP & 15.44 $\pm$ 1.47 & 0/30 & 0.00 & 0.00 to 11.35 \\
+IEEE33 M20 & Ridge & 0.0002485 $\pm$ 0.000486 & 4/30 & 13.33 & 5.31 to 29.68 \\
+IEEE33 M20 & LS & 0.0005564 $\pm$ 0.000882 & 0/30 & 0.00 & 0.00 to 11.35 \\
+IEEE33 M14 & MCP-DAGWO & 64.17 $\pm$ 3.82 & 8/30 & 26.67 & 14.18 to 44.45 \\
+IEEE33 M14 & MCP-DAGWO-raw & 64.07 $\pm$ 3.82 & 3/30 & 10.00 & 3.46 to 25.62 \\
+IEEE33 M14 & GWO-MCP & 19.98 $\pm$ 0.869 & 7/30 & 23.33 & 11.79 to 40.93 \\
+IEEE33 M14 & OMP & 0.004964 $\pm$ 0.00112 & 0/30 & 0.00 & 0.00 to 11.35 \\
+IEEE33 M14 & FISTA-LASSO & 0.0007303 $\pm$ $5.66\!\times\!10^{-5}$ & 8/30 & 26.67 & 14.18 to 44.45 \\
+IEEE33 M14 & Elastic-Net & 0.0007561 $\pm$ 0.000137 & 2/30 & 6.67 & 1.85 to 21.32 \\
+IEEE33 M14 & PSO-MCP & 14.81 $\pm$ 0.71 & 0/30 & 0.00 & 0.00 to 11.35 \\
+IEEE33 M14 & Ridge & $8.466\!\times\!10^{-5}$ $\pm$ $2.63\!\times\!10^{-5}$ & 0/30 & 0.00 & 0.00 to 11.35 \\
+IEEE33 M14 & LS & 0.0001303 $\pm$ $4.02\!\times\!10^{-5}$ & 0/30 & 0.00 & 0.00 to 11.35 \\
+IEEE69 M35 & MCP-DAGWO & 119 $\pm$ 5.92 & 5/30 & 16.67 & 7.34 to 33.56 \\
+IEEE69 M35 & MCP-DAGWO-raw & 118.8 $\pm$ 5.91 & 0/30 & 0.00 & 0.00 to 11.35 \\
+IEEE69 M35 & GWO-MCP & 38.85 $\pm$ 1.56 & 0/30 & 0.00 & 0.00 to 11.35 \\
+IEEE69 M35 & OMP & 0.005706 $\pm$ 0.00387 & 0/30 & 0.00 & 0.00 to 11.35 \\
+IEEE69 M35 & FISTA-LASSO & 0.001767 $\pm$ 0.000842 & 0/30 & 0.00 & 0.00 to 11.35 \\
+IEEE69 M35 & Elastic-Net & 0.001739 $\pm$ 0.000823 & 0/30 & 0.00 & 0.00 to 11.35 \\
+IEEE69 M35 & PSO-MCP & 27.84 $\pm$ 1.32 & 0/30 & 0.00 & 0.00 to 11.35 \\
+IEEE69 M35 & Ridge & 0.0001962 $\pm$ 0.000146 & 0/30 & 0.00 & 0.00 to 11.35 \\
+IEEE69 M35 & LS & 0.0004314 $\pm$ 0.000249 & 0/30 & 0.00 & 0.00 to 11.35 \\
+125-bus eq. M55 & MCP-DAGWO & 220.4 $\pm$ 19.3 & 14/30 & 46.67 & 30.23 to 63.86 \\
+125-bus eq. M55 & MCP-DAGWO-raw & 220.1 $\pm$ 19.3 & 12/30 & 40.00 & 24.59 to 57.68 \\
+125-bus eq. M55 & GWO-MCP & 72.81 $\pm$ 5.34 & 0/30 & 0.00 & 0.00 to 11.35 \\
+125-bus eq. M55 & OMP & 0.007142 $\pm$ 0.0021 & 4/30 & 13.33 & 5.31 to 29.68 \\
+125-bus eq. M55 & FISTA-LASSO & 0.006341 $\pm$ 0.00123 & 2/30 & 6.67 & 1.85 to 21.32 \\
+125-bus eq. M55 & Elastic-Net & 0.006547 $\pm$ 0.00126 & 0/30 & 0.00 & 0.00 to 11.35 \\
+125-bus eq. M55 & PSO-MCP & 55.27 $\pm$ 4.66 & 0/30 & 0.00 & 0.00 to 11.35 \\
+125-bus eq. M55 & Ridge & 0.0003563 $\pm$ $8.97\!\times\!10^{-5}$ & 0/30 & 0.00 & 0.00 to 11.35 \\
+125-bus eq. M55 & LS & 0.0007017 $\pm$ $7.47\!\times\!10^{-5}$ & 0/30 & 0.00 & 0.00 to 11.35 \\
+\end{longtable}
+\endgroup

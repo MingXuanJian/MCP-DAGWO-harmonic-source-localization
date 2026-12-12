@@ -1,0 +1,104 @@
+{
+  "Status": "adopted_final",
+  "ReleaseHash": "c036317b0d58a86bbd3cda566cb04143e1b8745a03d70719a4d2571a5e8288d3",
+  "Algorithm": "V5 S1 + original S2 + ContinuedGuard S3",
+  "Records": 2580,
+  "MethodRows": 15060,
+  "DataRoot": "D:\\MCP测试\\MCP_DAGWO_Final_Research_Project\\04_RESULTS\\FORMAL",
+  "ScientificFigures": 24,
+  "Tables": 25,
+  "CurrentInputFiles": 5022,
+  "AlgorithmPackage": "D:\\MCP测试\\MCP_DAGWO_Final_Research_Project\\07_RUN_SCRIPTS\\CONTINUED_GUARD_RERUN_20261124",
+  "SourceCSV": [
+    {
+      "path": "D:\\MCP测试\\MCP_DAGWO_Final_Research_Project\\04_RESULTS\\FORMAL\\01_main\\IEEE123\\raw.csv",
+      "sha256": "366f56ffde87e9b91ad4daf5d85454ff057f72c51c45b018700d3f8afe666797"
+    },
+    {
+      "path": "D:\\MCP测试\\MCP_DAGWO_Final_Research_Project\\04_RESULTS\\FORMAL\\01_main\\IEEE33\\raw.csv",
+      "sha256": "0fc77a4fcb0991c8a063ca94a64b638e1936a0b6d9db78d3f4d0a75c40c5e6de"
+    },
+    {
+      "path": "D:\\MCP测试\\MCP_DAGWO_Final_Research_Project\\04_RESULTS\\FORMAL\\01_main\\IEEE69\\raw.csv",
+      "sha256": "610f3a89968066f6ae1a5d1fd53015b30e3b02cabd2902da10cee7165509c16f"
+    },
+    {
+      "path": "D:\\MCP测试\\MCP_DAGWO_Final_Research_Project\\04_RESULTS\\FORMAL\\02_measurement\\IEEE123\\raw.csv",
+      "sha256": "cc62077fdb9de8d2d859ea4a1adfe89c7e1b23c1a7aac3bfdb64084237f95ab6"
+    },
+    {
+      "path": "D:\\MCP测试\\MCP_DAGWO_Final_Research_Project\\04_RESULTS\\FORMAL\\02_measurement\\IEEE33\\raw.csv",
+      "sha256": "501909b502a6f3331b46213fb98a925ea934d5d7b30b4d134ce79aaebfe958dd"
+    },
+    {
+      "path": "D:\\MCP测试\\MCP_DAGWO_Final_Research_Project\\04_RESULTS\\FORMAL\\02_measurement\\IEEE69\\raw.csv",
+      "sha256": "e16fe0ddbe6944bda6a3224b7e6ddcdfb9f081f7f9a039259561ac11ad672e0f"
+    },
+    {
+      "path": "D:\\MCP测试\\MCP_DAGWO_Final_Research_Project\\04_RESULTS\\FORMAL\\03_snr\\IEEE123\\raw.csv",
+      "sha256": "ba14496e8738bfd8f2ec7c15f6fc7bb1be85deb395e3325ef2f75924556a948c"
+    },
+    {
+      "path": "D:\\MCP测试\\MCP_DAGWO_Final_Research_Project\\04_RESULTS\\FORMAL\\03_snr\\IEEE33\\raw.csv",
+      "sha256": "81679455eefa0e879a94461d45fdbef021d9da9922b38fc225712ed0f4449ed1"
+    },
+    {
+      "path": "D:\\MCP测试\\MCP_DAGWO_Final_Research_Project\\04_RESULTS\\FORMAL\\03_snr\\IEEE69\\raw.csv",
+      "sha256": "db5b1b584cd54ace1839e77334148bb88b99c7c43a3495d65140d612faf84416"
+    },
+    {
+      "path": "D:\\MCP测试\\MCP_DAGWO_Final_Research_Project\\04_RESULTS\\FORMAL\\04_ablation\\IEEE33\\raw.csv",
+      "sha256": "ef1a5307e3abee4e3d7d4dc650e0817f3e7335d32278a9f8449347337e95193a"
+    },
+    {
+      "path": "D:\\MCP测试\\MCP_DAGWO_Final_Research_Project\\04_RESULTS\\FORMAL\\04_ablation\\IEEE69\\raw.csv",
+      "sha256": "3960524e42dd4a2306fc2b24155d885fa3b5339f9b024e174663cfe43d451002"
+    },
+    {
+      "path": "D:\\MCP测试\\MCP_DAGWO_Final_Research_Project\\04_RESULTS\\FORMAL\\05_parameter\\IEEE123\\raw.csv",
+      "sha256": "a4734b8c6deff08b770550f312e20a37d2041f39fdb7029a6af5c6644f11d505"
+    },
+    {
+      "path": "D:\\MCP测试\\MCP_DAGWO_Final_Research_Project\\04_RESULTS\\FORMAL\\05_parameter\\IEEE33\\raw.csv",
+      "sha256": "f1c17af894fc2723bb1e8356fd265440628751f2129e82cd38e35f7d22b7a697"
+    },
+    {
+      "path": "D:\\MCP测试\\MCP_DAGWO_Final_Research_Project\\04_RESULTS\\FORMAL\\06_lsr\\IEEE123\\raw.csv",
+      "sha256": "fb45931f1a21a18a2ff936fba84c3fd8970093b8de0370b8ccfded3ae3fcbfec"
+    },
+    {
+      "path": "D:\\MCP测试\\MCP_DAGWO_Final_Research_Project\\04_RESULTS\\FORMAL\\06_lsr\\IEEE33\\raw.csv",
+      "sha256": "f2fb728a66cf70f2e16c629b962e6a6c44c9b10c8bda6a76565eb8cd4b9d6baa"
+    },
+    {
+      "path": "D:\\MCP测试\\MCP_DAGWO_Final_Research_Project\\04_RESULTS\\FORMAL\\07_sourcecount\\IEEE33\\raw.csv",
+      "sha256": "0eaf2adcb447a84a7367476377c19d419bb4b9b5a90db23d8b2a6b0d691662de"
+    }
+  ],
+  "Validation": {
+    "Status": "passed",
+    "DataRoot": "D:\\MCP测试\\MCP_DAGWO_Final_Research_Project\\04_RESULTS\\FORMAL",
+    "PlotStatisticalGroups": 964,
+    "SummaryGroups": 502,
+    "MethodRows": 15060,
+    "ScientificFigures": 24,
+    "ThreeLineTables": 30,
+    "Representatives": 4,
+    "MaxRelativeNumericalDifference": 4.53433727195559e-15,
+    "RasterDPI": 600
+  },
+  "OriginalRunMetadata": "completion.json and run_manifest.json describe pre-adoption execution; FINAL_RELEASE.json records adoption",
+  "Boundaries": [
+    "known K",
+    "real nonnegative fifth-harmonic currents",
+    "five-arm composition does not test full factorial interaction"
+  ],
+  "ReplacedResultsDeleted": true,
+  "DataChecksumIndex": "final_data_hashes.json",
+  "LaTeXCompilation": "passed; 30 pages; no overfull boxes",
+  "MainTables": 10,
+  "AppendixTables": 15,
+  "MainFigureSheets": 28,
+  "AppendixFigureSheets": 1,
+  "PresentationReorganized": "2026-11-28"
+}

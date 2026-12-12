@@ -1,0 +1,80 @@
+FROZEN CANDIDATE: c036317b0d58a86bbd3cda566cb04143e1b8745a03d70719a4d2571a5e8288d3
+OUTPUT: D:\MCP测试\MCP_DAGWO_Final_Research_Project\04_RESULTS\QUICK_CANDIDATE\CG_c036317b0d58
+COMPLETE main / IEEE33
+Candidate records: 16/16; directory: D:\MCP测试\MCP_DAGWO_Final_Research_Project\04_RESULTS\QUICK_CANDIDATE\CG_c036317b0d58
+COMPLETE main / IEEE69
+Candidate records: 16/16; directory: D:\MCP测试\MCP_DAGWO_Final_Research_Project\04_RESULTS\QUICK_CANDIDATE\CG_c036317b0d58
+COMPLETE main / IEEE123
+Candidate records: 16/16; directory: D:\MCP测试\MCP_DAGWO_Final_Research_Project\04_RESULTS\QUICK_CANDIDATE\CG_c036317b0d58
+COMPLETE ablation / IEEE33
+Candidate records: 16/16; directory: D:\MCP测试\MCP_DAGWO_Final_Research_Project\04_RESULTS\QUICK_CANDIDATE\CG_c036317b0d58
+COMPLETE ablation / IEEE69
+Candidate records: 16/16; directory: D:\MCP测试\MCP_DAGWO_Final_Research_Project\04_RESULTS\QUICK_CANDIDATE\CG_c036317b0d58
+COMPLETE measurement / IEEE33
+Candidate records: 16/16; directory: D:\MCP测试\MCP_DAGWO_Final_Research_Project\04_RESULTS\QUICK_CANDIDATE\CG_c036317b0d58
+COMPLETE measurement / IEEE69
+Candidate records: 16/16; directory: D:\MCP测试\MCP_DAGWO_Final_Research_Project\04_RESULTS\QUICK_CANDIDATE\CG_c036317b0d58
+COMPLETE measurement / IEEE123
+Candidate records: 16/16; directory: D:\MCP测试\MCP_DAGWO_Final_Research_Project\04_RESULTS\QUICK_CANDIDATE\CG_c036317b0d58
+COMPLETE snr / IEEE33
+Candidate records: 16/16; directory: D:\MCP测试\MCP_DAGWO_Final_Research_Project\04_RESULTS\QUICK_CANDIDATE\CG_c036317b0d58
+COMPLETE snr / IEEE69
+Candidate records: 16/16; directory: D:\MCP测试\MCP_DAGWO_Final_Research_Project\04_RESULTS\QUICK_CANDIDATE\CG_c036317b0d58
+COMPLETE snr / IEEE123
+Candidate records: 16/16; directory: D:\MCP测试\MCP_DAGWO_Final_Research_Project\04_RESULTS\QUICK_CANDIDATE\CG_c036317b0d58
+COMPLETE parameter / IEEE33
+Candidate records: 16/16; directory: D:\MCP测试\MCP_DAGWO_Final_Research_Project\04_RESULTS\QUICK_CANDIDATE\CG_c036317b0d58
+COMPLETE parameter / IEEE123
+Candidate records: 16/16; directory: D:\MCP测试\MCP_DAGWO_Final_Research_Project\04_RESULTS\QUICK_CANDIDATE\CG_c036317b0d58
+COMPLETE sourcecount / IEEE33
+Candidate records: 16/16; directory: D:\MCP测试\MCP_DAGWO_Final_Research_Project\04_RESULTS\QUICK_CANDIDATE\CG_c036317b0d58
+COMPLETE lsr / IEEE33
+Candidate records: 16/16; directory: D:\MCP测试\MCP_DAGWO_Final_Research_Project\04_RESULTS\QUICK_CANDIDATE\CG_c036317b0d58
+COMPLETE lsr / IEEE123
+Candidate records: 16/16; directory: D:\MCP测试\MCP_DAGWO_Final_Research_Project\04_RESULTS\QUICK_CANDIDATE\CG_c036317b0d58
+        Stage         Network     Expected    Completed    Complete
+    _____________    _________    ________    _________    ________
+
+    "main"           "IEEE33"        1            1         true   
+    "main"           "IEEE69"        1            1         true   
+    "main"           "IEEE123"       1            1         true   
+    "ablation"       "IEEE33"        1            1         true   
+    "ablation"       "IEEE69"        1            1         true   
+    "measurement"    "IEEE33"        1            1         true   
+    "measurement"    "IEEE69"        1            1         true   
+    "measurement"    "IEEE123"       1            1         true   
+    "snr"            "IEEE33"        1            1         true   
+    "snr"            "IEEE69"        1            1         true   
+    "snr"            "IEEE123"       1            1         true   
+    "parameter"      "IEEE33"        1            1         true   
+    "parameter"      "IEEE123"       1            1         true   
+    "sourcecount"    "IEEE33"        1            1         true   
+    "lsr"            "IEEE33"        1            1         true   
+    "lsr"            "IEEE123"       1            1         true   
+
+Candidate records: 16/16; directory: D:\MCP测试\MCP_DAGWO_Final_Research_Project\04_RESULTS\QUICK_CANDIDATE\CG_c036317b0d58
+ALL CANDIDATE EXPERIMENTS COMPLETE. Original FORMAL has not been replaced.
+FROZEN CANDIDATE: c036317b0d58a86bbd3cda566cb04143e1b8745a03d70719a4d2571a5e8288d3
+OUTPUT: D:\MCP测试\MCP_DAGWO_Final_Research_Project\04_RESULTS\FORMAL_CANDIDATE\CG_c036317b0d58
+Release/dependencies validated. 16 stage-network jobs.
+        Stage         Network     Expected    Completed    Complete
+    _____________    _________    ________    _________    ________
+
+    "main"           "IEEE33"        60           0         false  
+    "main"           "IEEE69"        30           0         false  
+    "main"           "IEEE123"       30           0         false  
+    "ablation"       "IEEE33"        30           0         false  
+    "ablation"       "IEEE69"        30           0         false  
+    "measurement"    "IEEE33"       150           0         false  
+    "measurement"    "IEEE69"       150           0         false  
+    "measurement"    "IEEE123"      120           0         false  
+    "snr"            "IEEE33"       180           0         false  
+    "snr"            "IEEE69"       180           0         false  
+    "snr"            "IEEE123"      180           0         false  
+    "parameter"      "IEEE33"       540           0         false  
+    "parameter"      "IEEE123"      540           0         false  
+    "sourcecount"    "IEEE33"       300           0         false  
+    "lsr"            "IEEE33"        30           0         false  
+    "lsr"            "IEEE123"       30           0         false  
+
+Candidate records: 0/2580; directory: D:\MCP测试\MCP_DAGWO_Final_Research_Project\04_RESULTS\FORMAL_CANDIDATE\CG_c036317b0d58

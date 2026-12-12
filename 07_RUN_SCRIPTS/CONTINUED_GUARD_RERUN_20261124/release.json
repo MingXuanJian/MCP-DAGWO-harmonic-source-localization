@@ -1,0 +1,677 @@
+{
+  "ReleaseHash": "c036317b0d58a86bbd3cda566cb04143e1b8745a03d70719a4d2571a5e8288d3",
+  "Files": [
+    {
+      "Path": "adapter/cg_refine.m",
+      "SHA256": "0b56e09f40f946273fbc94f92284e39accd98323fd178e7b5a1cea38de5aed30"
+    },
+    {
+      "Path": "adapter/ma_search.m",
+      "SHA256": "3c03165137bcb89af1b11a6f8e4b51d523f42ef86821bccb6254a9db8f1d35b9"
+    },
+    {
+      "Path": "adapter/rr_ablation.m",
+      "SHA256": "92226069da6e76989a025359f2db6ec57314854fdb34906010351936f8453e77"
+    },
+    {
+      "Path": "adapter/rr_atomic.m",
+      "SHA256": "71a768c7e69ceafa4350bedaaad9528eefc9d687fe4ed6d2b802858e2c4bdb06"
+    },
+    {
+      "Path": "adapter/rr_compare.m",
+      "SHA256": "ae4c14ef96ad2d237f58a8f3416620b199ce97e42ca391c14b977e133b4cb73b"
+    },
+    {
+      "Path": "adapter/rr_context.m",
+      "SHA256": "39930db2cf08a943e1b7ec86b27313feac010f2a3f6cb16f6e545c4b56472736"
+    },
+    {
+      "Path": "adapter/rr_input_hash.m",
+      "SHA256": "1a7c9d25aeb4dea8fd9fb2970a88b6f6cd7510df6ee493015027020605dfdb6c"
+    },
+    {
+      "Path": "adapter/rr_jobs.m",
+      "SHA256": "25a246c5cdeb98c6c843c24cd3dd2f4cede8d304d9b8b431cb99a4305f97349e"
+    },
+    {
+      "Path": "adapter/rr_merge.m",
+      "SHA256": "6a0724b58729b530c626da4644a9442a84b022bcf47cb97fea342fde696f5a51"
+    },
+    {
+      "Path": "adapter/rr_search.m",
+      "SHA256": "3632866f3bb64f7d9d228bed6f2b5ead03ea9022f603154700505d243e4e20c4"
+    },
+    {
+      "Path": "adapter/rr_solve.m",
+      "SHA256": "7f8ee66b4de812cd38fc8de808d4b2830374d294b817c0c765e45a93381c920c"
+    },
+    {
+      "Path": "adapter/rr_stage.m",
+      "SHA256": "ec0bd74560bbe88f013758ef429c481b15f7f7eb01e0a37ce05e79090bf4fc27"
+    },
+    {
+      "Path": "adapter/rr_status.m",
+      "SHA256": "71d3d634559cd1f3d6dfa7f3b3a7d873aacd2774b03eafae1c941b0696fe9416"
+    },
+    {
+      "Path": "adapter/rr_trial.m",
+      "SHA256": "61a1c10c8a0a5e87a4cd1f2ed2cc9c59ca510b1b67f141155af7e4771f867f77"
+    },
+    {
+      "Path": "adapter/rr_validate_record.m",
+      "SHA256": "96edd157dcfeece61146201958d9b04ee19b22773fe637a58cd716872d085015"
+    },
+    {
+      "Path": "adapter/sa_guarded_refine.m",
+      "SHA256": "1995b273cfccd384b8e097d6ae112393cfc3cf4a21a51f38c0b1127a5601b290"
+    },
+    {
+      "Path": "adapter/sa_predictive_guard.m",
+      "SHA256": "33411dd6453d6e34a9e58b4192d892199c0bb48ae7ffbcd2c94c712bbedf5c3f"
+    },
+    {
+      "Path": "adapter/sa_refine.m",
+      "SHA256": "367e48d687dca43fb73f79147b70906455dd9699a42c72e4fc6e341fda6c3bb7"
+    },
+    {
+      "Path": "clear_stale_revision_lock.m",
+      "SHA256": "d01a6bcb9e58d04be4f2f8caac90409e6e9ccb056cd3315cd5c0ff0e67f2ee70"
+    },
+    {
+      "Path": "engine/01_CODE/final_algorithm/matlab/examples/make_ieee33_ieee69_case.m",
+      "SHA256": "ae4acb1ca7c71ff5f7ae2fc97efeba013a2cb2e9a74661a72b30b7e0ea9f4fff"
+    },
+    {
+      "Path": "engine/01_CODE/final_algorithm/matlab/examples/run_final_demo.m",
+      "SHA256": "b0b2a83509cb63148dae3907ef54e4134d69e79a94e45f56fc9226e5935efb02"
+    },
+    {
+      "Path": "engine/01_CODE/final_algorithm/matlab/examples/verify_screening_four_cases.m",
+      "SHA256": "96f18e888663b6daddb36de68eeaa3986d9d6ebd95894832f91823a43ac1a7c3"
+    },
+    {
+      "Path": "engine/01_CODE/final_algorithm/matlab/internal/example_model/add_complex_awgn.m",
+      "SHA256": "b39baa1806bab6c795513cd318b37362d0cc4be0f4e8e2c086901a9ecdaaa587"
+    },
+    {
+      "Path": "engine/01_CODE/final_algorithm/matlab/internal/example_model/build_selection_matrix.m",
+      "SHA256": "7780d75e0f0b4b420ddefd398c768137dc2b6476fcb9215a31fdbf724628802b"
+    },
+    {
+      "Path": "engine/01_CODE/final_algorithm/matlab/internal/example_model/form_zbus_harmonic.m",
+      "SHA256": "362ef45b5f0577449d948467524fea75944f49e0786acef086f4bebc99c0c5c3"
+    },
+    {
+      "Path": "engine/01_CODE/final_algorithm/matlab/internal/example_model/get_ieee33_data.m",
+      "SHA256": "2b3dc065968360b587b4aa4898f71771eb42688efc22a96194dd70f845ee4b2e"
+    },
+    {
+      "Path": "engine/01_CODE/final_algorithm/matlab/internal/example_model/get_ieee69_data.m",
+      "SHA256": "22e954a04b63360a6b5a356036b06a5984a9e1d660cbae49f109c5355ff60a8a"
+    },
+    {
+      "Path": "engine/01_CODE/final_algorithm/matlab/internal/example_model/get_measurement_set.m",
+      "SHA256": "b7e2a695ebdf868c2fa99936989912ab99438310a6e5455a32ebbce51ddb2271"
+    },
+    {
+      "Path": "engine/01_CODE/final_algorithm/matlab/internal/model/build_real_nonnegative_model_normalized.m",
+      "SHA256": "7ae1d7e0155d445645a51ff33025621802ff65980fe0c87df3628f3460a1fbb5"
+    },
+    {
+      "Path": "engine/01_CODE/final_algorithm/matlab/internal/objective/mcp_hsl_objective_physical.m",
+      "SHA256": "441550a672412a46f7bcf827ceeb093e3ec6bfbe60cd8316a38cff510a6339c9"
+    },
+    {
+      "Path": "engine/01_CODE/final_algorithm/matlab/internal/objective/mcp_penalty.m",
+      "SHA256": "0f9dd1e3c6a821ec93c4b97f6419cd985d4a36aab6db5c428977e5ae4f208eae"
+    },
+    {
+      "Path": "engine/01_CODE/final_algorithm/matlab/internal/objective/mcp_prox_repair_physical.m",
+      "SHA256": "8db11578486946d52fbeef306197c5cecda79182235062aee9bd96abff1f069f"
+    },
+    {
+      "Path": "engine/01_CODE/final_algorithm/matlab/internal/reference_only/mcp_v5_simple_refine.m",
+      "SHA256": "415972e1744970c1cf0f07bbb196392533df6889129c9edcd1147e173f5485ad"
+    },
+    {
+      "Path": "engine/01_CODE/final_algorithm/matlab/internal/search/gwo_leader_update.m",
+      "SHA256": "8b1ec4a66d97cf282644147ecffb001a2c52f879a5aaa6da342a629be2e3b1aa"
+    },
+    {
+      "Path": "engine/01_CODE/final_algorithm/matlab/internal/search/initialize_population_dagwo.m",
+      "SHA256": "3b67bf749b1e8b080cc0335a053c9251cb4f3ce930454c4a0522e432fb7556b8"
+    },
+    {
+      "Path": "engine/01_CODE/final_algorithm/matlab/internal/search/MCP_DAGWO_V2.m",
+      "SHA256": "adb7361c981ed554c3dea526ebdf9e835143f09f8666ac79bb07be62001db9ca"
+    },
+    {
+      "Path": "engine/01_CODE/final_algorithm/matlab/internal/search/mcp_v2_prox_repair.m",
+      "SHA256": "b12dc565c9287f8eaa53587247603e21ea9621a331ceb03bb32eac85c3e39f2a"
+    },
+    {
+      "Path": "engine/01_CODE/final_algorithm/matlab/internal/search/mcp_v2_settings.m",
+      "SHA256": "db36af33e48bc5b4c55e807cce1f8001aa442f1232bb233fd12b4e37b7350033"
+    },
+    {
+      "Path": "engine/01_CODE/final_algorithm/matlab/internal/support/graph_neighbors.m",
+      "SHA256": "3990b1795fe6d2e0d5eca8139e0ae342983473e3170c358f2b77a0a419af0ed8"
+    },
+    {
+      "Path": "engine/01_CODE/final_algorithm/matlab/internal/support/mcp_v2_candidates.m",
+      "SHA256": "778cb5f39d4bb9b16ca9579de62f31ac05e3c5ce412689fbe575a3186010f830"
+    },
+    {
+      "Path": "engine/01_CODE/final_algorithm/matlab/internal/support/mcp_v2_nnls_ridge.m",
+      "SHA256": "d8431386abbb1809d9c7f08869a4476d50d3d3ef5bbf8b8f8a7cdc16f5da7d8a"
+    },
+    {
+      "Path": "engine/01_CODE/final_algorithm/matlab/internal/support/mcp_v5_anchor.m",
+      "SHA256": "54e0e0e566c4c57981ce12e1191b36c6c212be0f8f5e0bcdcdf98df939d61e37"
+    },
+    {
+      "Path": "engine/01_CODE/final_algorithm/matlab/internal/support/mcp_v5_pool.m",
+      "SHA256": "233b3a55528589ef40392a62d4fd00712f3e0cd6f63ec6022cd63ce64c13c603"
+    },
+    {
+      "Path": "engine/01_CODE/final_algorithm/matlab/internal/support/mcp_v5_settings.m",
+      "SHA256": "9c35dc87029b5f0ede8892b7e3e57f10225d846ad397daa8f86be7bd0ac80d9e"
+    },
+    {
+      "Path": "engine/01_CODE/final_algorithm/matlab/internal/support/mcp_v7_residual_lb_setup.m",
+      "SHA256": "28ffab2cb6c35898390e9c7f63181da14508d88c1997a0dd069504565602973e"
+    },
+    {
+      "Path": "engine/01_CODE/final_algorithm/matlab/internal/support/mcp_v7_residual_lower_bound.m",
+      "SHA256": "4a48d3871d6348e70582a8a3a331f2adf7f55a0c60e5e287fe78643476cad0a2"
+    },
+    {
+      "Path": "engine/01_CODE/final_algorithm/matlab/internal/support/mcp_v7_screened_refine.m",
+      "SHA256": "b0534baebe3f92ddc058aa8095ab55d9484ec7570d56f62e1f7337f74c78b2d2"
+    },
+    {
+      "Path": "engine/01_CODE/final_algorithm/matlab/internal/support/mcp_v7_settings.m",
+      "SHA256": "cbb78f456cbcf68e624a007d52f2c12864d6dcaa3ad06eda0f2ca2dcfc7a9335"
+    },
+    {
+      "Path": "engine/01_CODE/final_algorithm/matlab/internal/utils/BoundClampRow.m",
+      "SHA256": "5e27d4eed57b3d28dd3ca8566a038ab43fb18d85bda9684524fb1fa64d136fc5"
+    },
+    {
+      "Path": "engine/01_CODE/final_algorithm/matlab/internal/utils/FirstNPrimes.m",
+      "SHA256": "44badb6b228b3109f7ec3884f93e94c1235ea9a0c1d172fbba4a8911d21fcc3d"
+    },
+    {
+      "Path": "engine/01_CODE/final_algorithm/matlab/internal/utils/GoodPointMatrix.m",
+      "SHA256": "9feb53f490c4fc894aa891ced0712ef705e95981ec680014f561d0a08829ffcc"
+    },
+    {
+      "Path": "engine/01_CODE/final_algorithm/matlab/internal/utils/q_to_full_current.m",
+      "SHA256": "9a8983d5b8903ef0c02ca8acf0a9af4d30b8817e9178bfe83f82d61fbaef6f1d"
+    },
+    {
+      "Path": "engine/01_CODE/final_algorithm/matlab/internal/utils/solve_min_norm_ls.m",
+      "SHA256": "5ec83106b6b475f5a3886b80f0200c01d1e7f13a2e71de73545582be7e0aa832"
+    },
+    {
+      "Path": "engine/01_CODE/final_algorithm/matlab/mcp_dagwo_final.m",
+      "SHA256": "6c1bc78c53bac1d29f30958ebc04174ba083e8b631f0735624e0848f9f597b8e"
+    },
+    {
+      "Path": "engine/01_CODE/final_algorithm/matlab/mcp_dagwo_final_options.m",
+      "SHA256": "987a7ce164c252c2c1dcfd571eceba3e0d04745cfe748ea964a09e089bd7d5e5"
+    },
+    {
+      "Path": "engine/01_CODE/final_algorithm/matlab/startup_final.m",
+      "SHA256": "08f6a1fbee2035232faca302a5a8b81d43e1d260bcd9c48fdb529eba4337013e"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/algorithms/DA_GWO.m",
+      "SHA256": "9de8fa39a4a6604316ce88115c77200e6e545598634359f9102b4f392b45d0c5"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/algorithms/gwo_leader_update.m",
+      "SHA256": "8b1ec4a66d97cf282644147ecffb001a2c52f879a5aaa6da342a629be2e3b1aa"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/algorithms/initialize_population_dagwo.m",
+      "SHA256": "3b67bf749b1e8b080cc0335a053c9251cb4f3ce930454c4a0522e432fb7556b8"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/algorithms/MCP_DAGWO.m",
+      "SHA256": "0356c0634b68326faaf8e69536d6b1d0c9d79fdd870260488d3beab4ca528636"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/algorithms/PSO_MCP.m",
+      "SHA256": "bdad036a99c5a7c7cce29dccf9836f10ce9bfb7fcf618deb4cb3d9fa0fc5f5ea"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/algorithms/Standard_GWO.m",
+      "SHA256": "818fe6b096dc7cbd75512bab467322f408a8a28ec2024c30dc93428ac5052814"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/core/build_hsl_case.m",
+      "SHA256": "8d2e85db77fd0a4e210c57510dbde3a639d2adf1ba9dacbac5affea82f5867f0"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/core/default_config.m",
+      "SHA256": "14d526344c36944f31e48cce241b6a607c1b9cbd9398f1a448d0afeeb8bc8ab9"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/core/extract_summary_table.m",
+      "SHA256": "5c5fcba76436a842029f4fb3f316e951c7e7ecdec47bd0ee31190574e4969d21"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/core/get_measurement_set.m",
+      "SHA256": "b7e2a695ebdf868c2fa99936989912ab99438310a6e5455a32ebbce51ddb2271"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/core/get_source_pool.m",
+      "SHA256": "82adc50159a6986263aaa0a789565690b0322056649680dfc6693278fa799df7"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/core/prepare_case_config.m",
+      "SHA256": "e934d420fa784fb3eb6ddfd39215837f372a2f65071b7eca8a85fe6737af74d3"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/core/run_ablation_case.m",
+      "SHA256": "a2b01d4ad917f07ae9c6ffbbfb218be952c5c3a896a657f8e4562c9ac4b88387"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/core/run_one_case.m",
+      "SHA256": "5b06c9bb8989299d8313f005d69425e206c3cfbdbbe492590a67c2b22de465db"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/core/set_network_preset.m",
+      "SHA256": "9f1764a6d406a16a0c3439119e28b83c86b2a58d0e5da2749ef248e93be6017b"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/network/add_complex_awgn.m",
+      "SHA256": "b39baa1806bab6c795513cd318b37362d0cc4be0f4e8e2c086901a9ecdaaa587"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/network/build_real_nonnegative_model_normalized.m",
+      "SHA256": "7ae1d7e0155d445645a51ff33025621802ff65980fe0c87df3628f3460a1fbb5"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/network/build_selection_matrix.m",
+      "SHA256": "7780d75e0f0b4b420ddefd398c768137dc2b6476fcb9215a31fdbf724628802b"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/network/form_zbus_harmonic.m",
+      "SHA256": "362ef45b5f0577449d948467524fea75944f49e0786acef086f4bebc99c0c5c3"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/network/get_ieee33_data.m",
+      "SHA256": "2b3dc065968360b587b4aa4898f71771eb42688efc22a96194dd70f845ee4b2e"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/network/get_ieee69_data.m",
+      "SHA256": "22e954a04b63360a6b5a356036b06a5984a9e1d660cbae49f109c5355ff60a8a"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/network/get_network_data.m",
+      "SHA256": "f39735effb0f5011c399a56b2cb5d966405116c4c6b936a32ab59f953f8d8f2b"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/objective/identity_repair.m",
+      "SHA256": "d4162e888c28307260784b85a9e281596df0420fab18976ccfc6cf7693127b4c"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/objective/mcp_hsl_objective_physical.m",
+      "SHA256": "441550a672412a46f7bcf827ceeb093e3ec6bfbe60cd8316a38cff510a6339c9"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/objective/mcp_penalty.m",
+      "SHA256": "0f9dd1e3c6a821ec93c4b97f6419cd985d4a36aab6db5c428977e5ae4f208eae"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/objective/mcp_prox_repair_physical.m",
+      "SHA256": "8db11578486946d52fbeef306197c5cecda79182235062aee9bd96abff1f069f"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/objective/residual_hsl_objective_physical.m",
+      "SHA256": "7ddab4dadbe89ecd00f7ac5f9639bb28ca6fc7c8b999c58b3183d8e0ad38d854"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/postprocess/build_refine_candidate_set.m",
+      "SHA256": "f6ab435442b04e2dbc41b11bfac03bc035c03fa6d4c4ce46c1bccfb47f5bd041"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/postprocess/debias_real_nonnegative_ridge.m",
+      "SHA256": "32dad5e712bfca1c263c988ce5bb7701388fda820f483a8b16b27f6dad3ce4be"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/postprocess/evaluate_localization.m",
+      "SHA256": "5e7e4a80b961d0ca39bf2808b0002d75dd4f764657c273ca4d70c0368100caa7"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/postprocess/graph_neighbors.m",
+      "SHA256": "3990b1795fe6d2e0d5eca8139e0ae342983473e3170c358f2b77a0a419af0ed8"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/postprocess/postprocess_and_evaluate.m",
+      "SHA256": "821ea6b20a51ac871152934490cee2cf3f50bb2a27b048d35fb16dd687657ea4"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/postprocess/postprocess_and_evaluate_refined.m",
+      "SHA256": "5cf792dd8fc691be4542dab456ccf2ae623d04b05a006f10fa87b230096bad53"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/postprocess/q_to_full_current.m",
+      "SHA256": "9a8983d5b8903ef0c02ca8acf0a9af4d30b8817e9178bfe83f82d61fbaef6f1d"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/postprocess/support_refinement_exhaustive.m",
+      "SHA256": "268353f288c057f8aec918143241b26cd7361e888a999ee4ab43427a6f66823a"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/postprocess/support_score_ridge.m",
+      "SHA256": "0320f4d98a416cc8fb1a8edb2cc518fa99b0c4916d102f8926925414866317d3"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/publication_suite/network/pub_build_case123.m",
+      "SHA256": "2484db030bacb210a7d49385616499aa04ba646bd5ed71ef54cbe9b260a58eae"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/publication_suite/network/pub_ieee123_measurements.m",
+      "SHA256": "7bf32c4fe8c7f30fa2b135e9cde1290abb70b6558a1f72a1491c7816136f2490"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/publication_suite/network/pub_ieee123_meta.m",
+      "SHA256": "76b74f0bb6861ba82c6e1da824f2655ed39101d37d68e7f8e6ce9a2bfa1bfd95"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/publication_suite/network/pub_ieee123_preset.m",
+      "SHA256": "aa1b70a5e3e67387c09b1e9b05e3c77d1a065494067cfa7c25904d15ad40060d"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/publication_suite/network/pub_prepare_case123.m",
+      "SHA256": "e046fc9f53a34b3f6dd7a93ef5e4346ace6bfb7e190a6421f10275772db0e9d1"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/publication_suite/network/pub_prepare_ieee123.m",
+      "SHA256": "1e2375735d9ec3ef05bc2eed75212b0c52fd8dfd7761fbcd53602ba32902d9b7"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/publication_suite/network/pub_run_ablation_case123.m",
+      "SHA256": "8919302ca1af1b477ca9c725783333576b2cc6986b868756fff9c7a2ae580dca"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/publication_suite/network/pub_run_one_case123.m",
+      "SHA256": "cab4271e22e867b29b7416c645c99df7fb8a1ff93068e08cd005ce0ce8a10cfb"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/publication_suite/reporting/pub_export_all.m",
+      "SHA256": "6ebbfd54eebe3d2cba98785f7b92157940947d15db2793d254f4b638a66c1e26"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/publication_suite/reporting/pub_export_figure.m",
+      "SHA256": "5790be8b0ba3d22aa38ab72ff1e96d91c217dc9a760273fc13fd911cd5039b50"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/publication_suite/reporting/pub_pair_plot.m",
+      "SHA256": "3606ded3eeebf5ba4fbb99a2911a7c8309e0bcbba09fe38b978a9ae5f949139f"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/publication_suite/reporting/pub_plot_ablation.m",
+      "SHA256": "db86738a1d174a9e2caa44d1274e80ea1d4522bc21db0363c849a3eda908ca32"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/publication_suite/reporting/pub_plot_lsr.m",
+      "SHA256": "f8f4d8ac2dbff6c5067cbad56b8ab717c4ffd178f1dd6d59918371608477f508"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/publication_suite/reporting/pub_plot_networks.m",
+      "SHA256": "9140cded277a99ff395b5340a3cec6d99e8eba782c461df81494e3485c6f2d43"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/publication_suite/reporting/pub_plot_parameter.m",
+      "SHA256": "8cf432c8cdfec2d9369753f12a34db3ff63da146db9f1bc2349379bfcaefa242"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/publication_suite/reporting/pub_plot_style.m",
+      "SHA256": "d1d5400c653179814bd06db3a0599f86fa01b1fc025912edc43acc58edf2e831"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/publication_suite/reporting/pub_three_line_table.m",
+      "SHA256": "1080eb6343ddf88603ecce601b87e5d9b02d767f339a8844b4c6fa603e1933b5"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/publication_suite/runner/pub_check.m",
+      "SHA256": "e2cc5b5f9a8cb9a795066107b4696ce3a6876754a45c2d15a044fa93a1c280e3"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/publication_suite/runner/pub_clean_rows.m",
+      "SHA256": "926b0bcaf23f05299f7787c1ec7392885d5035c83c04628c819e01ffda4da2ef"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/publication_suite/runner/pub_design.m",
+      "SHA256": "00420ce6fb177daf99e340f590ac0ea14885c72cb3b8de7dd7991e79f31156fd"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/publication_suite/runner/pub_job_cfg.m",
+      "SHA256": "77d0f4f24b97659f41c2c6d61374a2b26b8f149b457e2e348a6064e9b58a2c90"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/publication_suite/runner/pub_lsr_comparison.m",
+      "SHA256": "4e3188066b216fd0c549ecf640a24e0f67b967944805c9a0068a7ccd65c8198e"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/publication_suite/runner/pub_merge_rows.m",
+      "SHA256": "c6ec79108ce0a73ae2b3fdbc1715b7d75ece56bc3d7f1e9166c4e8415ecf3ebf"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/publication_suite/runner/pub_proposed_only.m",
+      "SHA256": "bf9ce113307ad972e1a515dfdabfc7cf70be9d027974b8ea11e6e1bd310f2416"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/publication_suite/runner/pub_run_stage.m",
+      "SHA256": "92d86b3c6024d45edc11f368af53e2428b50408b17131bd0b4c46309e215e67b"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/publication_suite/runner/pub_seed.m",
+      "SHA256": "60af40ab54d1d26ff40e26d038edf4ca70c35ae5b4975410b03f4bd4b29182cc"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/publication_suite/runner/pub_suite.m",
+      "SHA256": "577a1de8b0b2c8a96f4f68a770b183a764ae5d5344f06836de2d358cbfdda355"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/publication_suite/startup_publication.m",
+      "SHA256": "41ec8f242e4c12e1394b137b73d02aad885fc8d664beb3f99aee7fc30ae87cc9"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/publication_suite/supplement/pub_lsr_candidates.m",
+      "SHA256": "63827e81bc8d4af9e166150af4ce5a24d974f5a4faee4b737ed17560ba74842d"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/scripts/run_ablation_experiment.m",
+      "SHA256": "1f781298d4ac1ea9e5c78e13dec57a673dc2270e0ad73a5e99bf7794b2b45ce4"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/scripts/run_ablation_experiment_ieee69.m",
+      "SHA256": "b6989c066dd8b8b8c74e6676c73be0da6c81a71794c0eebf59ed681dc1944257"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/scripts/run_ablation_experiment_maincase.m",
+      "SHA256": "d60a1b37cdec1e59b058d7f8e3c360a77471e60f905697829c916302e493679b"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/scripts/run_all_experiments.m",
+      "SHA256": "81868d77748d91438eb3746d40ded0d07f620cb75e06125b21da90db9f5644c7"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/scripts/run_ieee69_experiments.m",
+      "SHA256": "f24830822c136e67ef2df70194975d36afbceb149e2a47660a187bb6487512f2"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/scripts/run_ieee69_stress_experiment.m",
+      "SHA256": "75a1324913a9add36f1a7fa8e7dfb85b0d427505264bb1eaccb9c49f19a78b16"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/scripts/run_main_case.m",
+      "SHA256": "17c08f6b286489d3b6a0702bc6364329b1db37ec7e864e3c7847a0437f7bf122"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/scripts/run_main_case_ieee69.m",
+      "SHA256": "52c7fc07841e58587f773f72b4837308923aefab848a7808b9f0080279c6a083"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/scripts/run_main_case_ieee69_representative.m",
+      "SHA256": "9623bd78eacdaf0493a84b38f1e952bc7c3a9de7d0a831f9e6f9812d5fb5d45b"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/scripts/run_main_case_ieee69_single_debug.m",
+      "SHA256": "3b8b5477e97b21c5b4bbceafff4c197ca1672cbf6d059a85bb0ec1dc09c9aee0"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/scripts/run_mcp_parameter_experiment.m",
+      "SHA256": "c7e781667884acd104ce0e1fab98c73d6c03bdb8ebb3abf72ad90446dc611388"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/scripts/run_measurement_count_experiment.m",
+      "SHA256": "97f76c51e0ebb1c1cf154ec50974f4ec0bdf3f8c8e6de2694135cabf1d83c5ee"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/scripts/run_measurement_count_experiment_ieee69.m",
+      "SHA256": "5d798eda46b10474b017dddc8ea5fd4e30b3bbb848a2416aff36c62cd3ac6d7d"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/scripts/run_snr_experiment.m",
+      "SHA256": "636544a07d79abc4918ad5e807c269b975e38c3db43cb6b6adb1c8a4213463de"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/scripts/run_snr_experiment_ieee69.m",
+      "SHA256": "5ad5122ce1af416851737d63a7ff03fd01cac6794742304a3700ff3056052086"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/scripts/run_source_count_experiment.m",
+      "SHA256": "e9cf2ba5b0035c99b1bfc7e58aabc1a44943901463a1fd8423168fa66919e081"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/scripts/run_source_count_experiment_ieee69.m",
+      "SHA256": "589e5e8523d86f198ed637df4e6e9878c0ad2807f8adb54358b8a16e07ef257e"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/scripts/startup_project.m",
+      "SHA256": "366118fa386207c117bdbf8831d3d34af4a68f6422d6365f86d00dc4a5a00337"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/solvers/solve_fista_nonnegative_elastic_net.m",
+      "SHA256": "da56020246142c02876aaa11f087ab7f406c19e89cc4283920bf00972cd74efe"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/solvers/solve_fista_nonnegative_lasso.m",
+      "SHA256": "33f517ef4b7982e7bdb1031734b2cad90fc59d343da9d824efae52d27c66480c"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/solvers/solve_min_norm_ls.m",
+      "SHA256": "5ec83106b6b475f5a3886b80f0200c01d1e7f13a2e71de73545582be7e0aa832"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/solvers/solve_omp_nonnegative.m",
+      "SHA256": "421e0cbd060696ee1a3c942b042427b04eaa3a10c767aa37c8267c58afba14cb"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/solvers/solve_ridge.m",
+      "SHA256": "74843ab626ce2ae29e83f4970b12405a9ac83c6127f5d66784b0a2ebbdecc5c1"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/solvers/solve_sparse_baseline.m",
+      "SHA256": "4cb04b9ef8c227b3d4d6b2552cbe2b87d52fbc4f0435c6364cbb63da8665f118"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/utils/BoundClampRow.m",
+      "SHA256": "5e27d4eed57b3d28dd3ca8566a038ab43fb18d85bda9684524fb1fa64d136fc5"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/utils/FirstNPrimes.m",
+      "SHA256": "44badb6b228b3109f7ec3884f93e94c1235ea9a0c1d172fbba4a8911d21fcc3d"
+    },
+    {
+      "Path": "engine/01_CODE/legacy_original/utils/GoodPointMatrix.m",
+      "SHA256": "9feb53f490c4fc894aa891ced0712ef705e95981ec680014f561d0a08829ffcc"
+    },
+    {
+      "Path": "engine/02_NETWORK_DATA/IEEE123_Derived/archived_equivalent_and_measurements.mat",
+      "SHA256": "071e1ef59a6a4af43f18038bff58f00ef2ff86b8aad7db46a3e1411ae739ed05"
+    },
+    {
+      "Path": "engine/02_NETWORK_DATA/IEEE123_Derived/DATA_PROVENANCE.md",
+      "SHA256": "75434dcff20dcfb23395cd700fd9f256892e07125143666dc7f1b826562cb3a5"
+    },
+    {
+      "Path": "engine/02_NETWORK_DATA/IEEE123_Derived/internal_index_map_pending_original_labels.csv",
+      "SHA256": "0e5d2ed076b122ace83c691a9dc8fcf9d2596d063ffa279cead887a73b2ebc99"
+    },
+    {
+      "Path": "engine/03_EXPERIMENTS/fx_ablation_baselines.m",
+      "SHA256": "66a3743bd8c63ccce3da341c0ec7ee099a04dedcd67324b692c0f05e4b2a1c66"
+    },
+    {
+      "Path": "engine/03_EXPERIMENTS/fx_baselines.m",
+      "SHA256": "d333ce940d0dfe0d20418b92110fa5f6e50ed878a72adcf093c0c9e6cc6eedec"
+    },
+    {
+      "Path": "engine/03_EXPERIMENTS/fx_check.m",
+      "SHA256": "015a144bc17301b75e3c7a4565a013bc7863a1b5c6fa4311583273df9ad7ff23"
+    },
+    {
+      "Path": "engine/03_EXPERIMENTS/fx_code_hash.m",
+      "SHA256": "a74009f16888f812cbe48af4db7533d3750847ec4fad849329be6732f31f1b6f"
+    },
+    {
+      "Path": "engine/03_EXPERIMENTS/fx_eval_output.m",
+      "SHA256": "921f021a06bfbc99331e4e85a10d544a127e4dccca9a657aa7c33ebbf2015445"
+    },
+    {
+      "Path": "engine/03_EXPERIMENTS/fx_input_seed.m",
+      "SHA256": "a800300d03263f6e067324dba7ec037248a4c473a58fd35d0c68dca1898bdca7"
+    },
+    {
+      "Path": "engine/03_EXPERIMENTS/fx_lsr_policies.m",
+      "SHA256": "d8891a13bc7b9462c0c4fb13425f4c5cd8c43ba584f18198ab81693ee17f653a"
+    },
+    {
+      "Path": "engine/03_EXPERIMENTS/fx_merge_rows.m",
+      "SHA256": "2354ce74819066c1ace7f6f65f57cfb40786bc2172ccc50cb1baed00388d719d"
+    },
+    {
+      "Path": "engine/03_EXPERIMENTS/fx_network_case.m",
+      "SHA256": "9cd5504f90c6c25aba46c6296e57c7e2140c2df56991667ec8b9d49c5e48bb5c"
+    },
+    {
+      "Path": "engine/03_EXPERIMENTS/fx_policy_refine.m",
+      "SHA256": "aae9ec793410bd56cebe423cf4d280e5c6e96a6471d664d50a0d4882d3b04b2c"
+    },
+    {
+      "Path": "engine/03_EXPERIMENTS/fx_protocol.m",
+      "SHA256": "c6f5f487b1ff0810c857ad302ebbc1f95b1bde62dc46e2a8d2fb593d6001bef9"
+    },
+    {
+      "Path": "engine/03_EXPERIMENTS/fx_run_new_best.m",
+      "SHA256": "76780f24ea5552bcd9c101f4d623c8a1261697da2712fe45fc402c6e0daaedb9"
+    },
+    {
+      "Path": "engine/03_EXPERIMENTS/fx_run_stage.m",
+      "SHA256": "572c42386e7aef9d371f658fad1af5c1f0bfc5730086abe9b801679015d4c9ba"
+    },
+    {
+      "Path": "engine/03_EXPERIMENTS/fx_stage_folder.m",
+      "SHA256": "f4f62b503bedafba5f8cb054c53c05cbec277dbba6547501b5327f7a43b7aecb"
+    },
+    {
+      "Path": "engine/03_EXPERIMENTS/fx_trial.m",
+      "SHA256": "4eaad75162b83f35e57ef09dc36acf0d4eb2542ed0113b0fd4a0c08994f3131f"
+    },
+    {
+      "Path": "run_mcp_revision.m",
+      "SHA256": "6a5fb68d13864dba53102ffe2b1e717a291675f214725d726b1a55afb865df3e"
+    },
+    {
+      "Path": "validate_revision_package.m",
+      "SHA256": "30d17c0fd6d6438fc84a1619c84996b8c5b302dc34c3e74d2412a0c96bfc1104"
+    }
+  ]
+}

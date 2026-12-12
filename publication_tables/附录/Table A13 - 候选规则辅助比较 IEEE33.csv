@@ -1,0 +1,4 @@
+﻿Network,Condition,Method,Precision (%),Current MSE (A2)
+IEEE33,"M=14, K=5",Amplitude + topology,79.33 +/- 13.37,5.3859e-02 +/- 3.924e-02
+IEEE33,"M=14, K=5",Amplitude + topology + correlation,79.33 +/- 13.37,5.3859e-02 +/- 3.924e-02
+IEEE33,"M=14, K=5",Amplitude,78.00 +/- 10.95,5.7328e-02 +/- 3.272e-02

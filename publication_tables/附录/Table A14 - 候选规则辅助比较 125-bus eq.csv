@@ -1,0 +1,4 @@
+﻿Network,Condition,Method,Precision (%),Current MSE (A2)
+125-bus eq.,"M=55, K=5",Amplitude + topology,89.33 +/- 12.58,8.7166e-03 +/- 1.029e-02
+125-bus eq.,"M=55, K=5",Amplitude + topology + correlation,89.33 +/- 12.58,8.7166e-03 +/- 1.029e-02
+125-bus eq.,"M=55, K=5",Amplitude,90.00 +/- 12.59,8.1754e-03 +/- 1.031e-02

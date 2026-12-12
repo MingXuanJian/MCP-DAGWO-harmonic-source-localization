@@ -1,0 +1,31 @@
+\begingroup
+\small
+\setlength{\tabcolsep}{2pt}
+\renewcommand{\arraystretch}{1.12}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{39mm}>{\raggedright\arraybackslash}p{40mm}>{\raggedright\arraybackslash}p{70mm}@{}}
+\caption{125-bus eq., M=55, SNR=40 dB, K=5: main comparison}\label{tab:result10}\\
+\toprule
+Method & Precision (\%) & Current MSE (A$^2$) \\
+\midrule
+\endfirsthead
+\multicolumn{3}{l}{\tablename\ \thetable\ (continued)}\\
+\toprule
+Method & Precision (\%) & Current MSE (A$^2$) \\
+\midrule
+\endhead
+\midrule
+\multicolumn{3}{r}{Continued on next page}\\
+\endfoot
+\bottomrule
+\endlastfoot
+MCP-DAGWO & 88.00 $\pm$ 12.43 & $9.8446\!\times\!10^{-3}$ $\pm$ $1.022\!\times\!10^{-2}$ \\
+MCP-DAGWO-raw & 86.00 $\pm$ 14.04 & $1.1667\!\times\!10^{-2}$ $\pm$ $1.209\!\times\!10^{-2}$ \\
+GWO-MCP & 63.33 $\pm$ 18.26 & $3.0358\!\times\!10^{-2}$ $\pm$ $1.535\!\times\!10^{-2}$ \\
+OMP & 68.00 $\pm$ 14.48 & $3.3695\!\times\!10^{-2}$ $\pm$ $1.852\!\times\!10^{-2}$ \\
+FISTA-LASSO & 73.33 $\pm$ 12.13 & $3.1968\!\times\!10^{-1}$ $\pm$ $8.265\!\times\!10^{-1}$ \\
+Elastic-Net & 67.33 $\pm$ 9.80 & $3.3180\!\times\!10^{-1}$ $\pm$ $7.453\!\times\!10^{-1}$ \\
+PSO-MCP & 0.00 $\pm$ 0.00 & $2.0573\!\times\!10^{-1}$ $\pm$ $3.330\!\times\!10^{-3}$ \\
+Ridge & 71.33 $\pm$ 10.08 & $9.7896\!\times\!10^{-2}$ $\pm$ $8.615\!\times\!10^{-2}$ \\
+LS & 3.33 $\pm$ 7.58 & $1.8854\!\times\!10^{0}$ $\pm$ $4.679\!\times\!10^{0}$ \\
+\end{longtable}
+\endgroup

@@ -1,0 +1,427 @@
+FROZEN CANDIDATE: 50c084ab35407cd3fc9a4e56bfc69451024960a8518016acd033ce25d960b6b7
+OUTPUT: D:\MCP测试\MCP_DAGWO_Final_Research_Project\04_RESULTS\QUICK_CANDIDATE\CG_50c084ab3540
+
+[main/IEEE33] condition 1/1, rep 1/1: M020_SNR040_K05_L01500_G04
+  IEEE33 M020_SNR040_K05_L01500_G04 rep001 S1S2=11 start 01/01 objective=0.00918989589 0.28s
+COMPLETE main / IEEE33
+        Stage         Network     Expected    Completed    Complete
+    _____________    _________    ________    _________    ________
+
+    "main"           "IEEE33"        1            1         true   
+    "main"           "IEEE69"        1            0         false  
+    "main"           "IEEE123"       1            0         false  
+    "ablation"       "IEEE33"        1            0         false  
+    "ablation"       "IEEE69"        1            0         false  
+    "measurement"    "IEEE33"        1            0         false  
+    "measurement"    "IEEE69"        1            0         false  
+    "measurement"    "IEEE123"       1            0         false  
+    "snr"            "IEEE33"        1            0         false  
+    "snr"            "IEEE69"        1            0         false  
+    "snr"            "IEEE123"       1            0         false  
+    "parameter"      "IEEE33"        1            0         false  
+    "parameter"      "IEEE123"       1            0         false  
+    "sourcecount"    "IEEE33"        1            0         false  
+    "lsr"            "IEEE33"        1            0         false  
+    "lsr"            "IEEE123"       1            0         false  
+
+Candidate records: 1/16; directory: D:\MCP测试\MCP_DAGWO_Final_Research_Project\04_RESULTS\QUICK_CANDIDATE\CG_50c084ab3540
+
+[main/IEEE69] condition 1/1, rep 1/1: M035_SNR040_K05_L01500_G04
+  IEEE69 M035_SNR040_K05_L01500_G04 rep001 S1S2=11 start 01/01 objective=0.00892526978 0.06s
+COMPLETE main / IEEE69
+        Stage         Network     Expected    Completed    Complete
+    _____________    _________    ________    _________    ________
+
+    "main"           "IEEE33"        1            1         true   
+    "main"           "IEEE69"        1            1         true   
+    "main"           "IEEE123"       1            0         false  
+    "ablation"       "IEEE33"        1            0         false  
+    "ablation"       "IEEE69"        1            0         false  
+    "measurement"    "IEEE33"        1            0         false  
+    "measurement"    "IEEE69"        1            0         false  
+    "measurement"    "IEEE123"       1            0         false  
+    "snr"            "IEEE33"        1            0         false  
+    "snr"            "IEEE69"        1            0         false  
+    "snr"            "IEEE123"       1            0         false  
+    "parameter"      "IEEE33"        1            0         false  
+    "parameter"      "IEEE123"       1            0         false  
+    "sourcecount"    "IEEE33"        1            0         false  
+    "lsr"            "IEEE33"        1            0         false  
+    "lsr"            "IEEE123"       1            0         false  
+
+Candidate records: 2/16; directory: D:\MCP测试\MCP_DAGWO_Final_Research_Project\04_RESULTS\QUICK_CANDIDATE\CG_50c084ab3540
+
+[main/IEEE123] condition 1/1, rep 1/1: M055_SNR040_K05_L01500_G04
+  IEEE123 M055_SNR040_K05_L01500_G04 rep001 S1S2=11 start 01/01 objective=0.00261061676 0.03s
+COMPLETE main / IEEE123
+        Stage         Network     Expected    Completed    Complete
+    _____________    _________    ________    _________    ________
+
+    "main"           "IEEE33"        1            1         true   
+    "main"           "IEEE69"        1            1         true   
+    "main"           "IEEE123"       1            1         true   
+    "ablation"       "IEEE33"        1            0         false  
+    "ablation"       "IEEE69"        1            0         false  
+    "measurement"    "IEEE33"        1            0         false  
+    "measurement"    "IEEE69"        1            0         false  
+    "measurement"    "IEEE123"       1            0         false  
+    "snr"            "IEEE33"        1            0         false  
+    "snr"            "IEEE69"        1            0         false  
+    "snr"            "IEEE123"       1            0         false  
+    "parameter"      "IEEE33"        1            0         false  
+    "parameter"      "IEEE123"       1            0         false  
+    "sourcecount"    "IEEE33"        1            0         false  
+    "lsr"            "IEEE33"        1            0         false  
+    "lsr"            "IEEE123"       1            0         false  
+
+Candidate records: 3/16; directory: D:\MCP测试\MCP_DAGWO_Final_Research_Project\04_RESULTS\QUICK_CANDIDATE\CG_50c084ab3540
+
+[ablation/IEEE33] condition 1/1, rep 1/1: M014_SNR040_K05_L01500_G04
+  IEEE33 M014_SNR040_K05_L01500_G04 rep001 S1S2=00 start 01/01 objective=0.0043011956 0.02s
+  IEEE33 M014_SNR040_K05_L01500_G04 rep001 S1S2=10 start 01/01 objective=0.00483772531 0.03s
+  IEEE33 M014_SNR040_K05_L01500_G04 rep001 S1S2=01 start 01/01 objective=0.0143867281 0.02s
+  IEEE33 M014_SNR040_K05_L01500_G04 rep001 S1S2=11 start 01/01 objective=0.00864825969 0.02s
+COMPLETE ablation / IEEE33
+        Stage         Network     Expected    Completed    Complete
+    _____________    _________    ________    _________    ________
+
+    "main"           "IEEE33"        1            1         true   
+    "main"           "IEEE69"        1            1         true   
+    "main"           "IEEE123"       1            1         true   
+    "ablation"       "IEEE33"        1            1         true   
+    "ablation"       "IEEE69"        1            0         false  
+    "measurement"    "IEEE33"        1            0         false  
+    "measurement"    "IEEE69"        1            0         false  
+    "measurement"    "IEEE123"       1            0         false  
+    "snr"            "IEEE33"        1            0         false  
+    "snr"            "IEEE69"        1            0         false  
+    "snr"            "IEEE123"       1            0         false  
+    "parameter"      "IEEE33"        1            0         false  
+    "parameter"      "IEEE123"       1            0         false  
+    "sourcecount"    "IEEE33"        1            0         false  
+    "lsr"            "IEEE33"        1            0         false  
+    "lsr"            "IEEE123"       1            0         false  
+
+Candidate records: 4/16; directory: D:\MCP测试\MCP_DAGWO_Final_Research_Project\04_RESULTS\QUICK_CANDIDATE\CG_50c084ab3540
+
+[ablation/IEEE69] condition 1/1, rep 1/1: M035_SNR040_K05_L01500_G04
+  IEEE69 M035_SNR040_K05_L01500_G04 rep001 S1S2=00 start 01/01 objective=0.0147427063 0.01s
+  IEEE69 M035_SNR040_K05_L01500_G04 rep001 S1S2=10 start 01/01 objective=0.00934825941 0.01s
+  IEEE69 M035_SNR040_K05_L01500_G04 rep001 S1S2=01 start 01/01 objective=0.0119067807 0.02s
+COMPLETE ablation / IEEE69
+        Stage         Network     Expected    Completed    Complete
+    _____________    _________    ________    _________    ________
+
+    "main"           "IEEE33"        1            1         true   
+    "main"           "IEEE69"        1            1         true   
+    "main"           "IEEE123"       1            1         true   
+    "ablation"       "IEEE33"        1            1         true   
+    "ablation"       "IEEE69"        1            1         true   
+    "measurement"    "IEEE33"        1            0         false  
+    "measurement"    "IEEE69"        1            0         false  
+    "measurement"    "IEEE123"       1            0         false  
+    "snr"            "IEEE33"        1            0         false  
+    "snr"            "IEEE69"        1            0         false  
+    "snr"            "IEEE123"       1            0         false  
+    "parameter"      "IEEE33"        1            0         false  
+    "parameter"      "IEEE123"       1            0         false  
+    "sourcecount"    "IEEE33"        1            0         false  
+    "lsr"            "IEEE33"        1            0         false  
+    "lsr"            "IEEE123"       1            0         false  
+
+Candidate records: 5/16; directory: D:\MCP测试\MCP_DAGWO_Final_Research_Project\04_RESULTS\QUICK_CANDIDATE\CG_50c084ab3540
+
+[measurement/IEEE33] condition 1/1, rep 1/1: M012_SNR040_K05_L01500_G04
+  IEEE33 M012_SNR040_K05_L01500_G04 rep001 S1S2=11 start 01/01 objective=0.0102481513 0.02s
+COMPLETE measurement / IEEE33
+        Stage         Network     Expected    Completed    Complete
+    _____________    _________    ________    _________    ________
+
+    "main"           "IEEE33"        1            1         true   
+    "main"           "IEEE69"        1            1         true   
+    "main"           "IEEE123"       1            1         true   
+    "ablation"       "IEEE33"        1            1         true   
+    "ablation"       "IEEE69"        1            1         true   
+    "measurement"    "IEEE33"        1            1         true   
+    "measurement"    "IEEE69"        1            0         false  
+    "measurement"    "IEEE123"       1            0         false  
+    "snr"            "IEEE33"        1            0         false  
+    "snr"            "IEEE69"        1            0         false  
+    "snr"            "IEEE123"       1            0         false  
+    "parameter"      "IEEE33"        1            0         false  
+    "parameter"      "IEEE123"       1            0         false  
+    "sourcecount"    "IEEE33"        1            0         false  
+    "lsr"            "IEEE33"        1            0         false  
+    "lsr"            "IEEE123"       1            0         false  
+
+Candidate records: 6/16; directory: D:\MCP测试\MCP_DAGWO_Final_Research_Project\04_RESULTS\QUICK_CANDIDATE\CG_50c084ab3540
+
+[measurement/IEEE69] condition 1/1, rep 1/1: M016_SNR040_K05_L01500_G04
+  IEEE69 M016_SNR040_K05_L01500_G04 rep001 S1S2=11 start 01/01 objective=0.00908173909 0.02s
+COMPLETE measurement / IEEE69
+        Stage         Network     Expected    Completed    Complete
+    _____________    _________    ________    _________    ________
+
+    "main"           "IEEE33"        1            1         true   
+    "main"           "IEEE69"        1            1         true   
+    "main"           "IEEE123"       1            1         true   
+    "ablation"       "IEEE33"        1            1         true   
+    "ablation"       "IEEE69"        1            1         true   
+    "measurement"    "IEEE33"        1            1         true   
+    "measurement"    "IEEE69"        1            1         true   
+    "measurement"    "IEEE123"       1            0         false  
+    "snr"            "IEEE33"        1            0         false  
+    "snr"            "IEEE69"        1            0         false  
+    "snr"            "IEEE123"       1            0         false  
+    "parameter"      "IEEE33"        1            0         false  
+    "parameter"      "IEEE123"       1            0         false  
+    "sourcecount"    "IEEE33"        1            0         false  
+    "lsr"            "IEEE33"        1            0         false  
+    "lsr"            "IEEE123"       1            0         false  
+
+Candidate records: 7/16; directory: D:\MCP测试\MCP_DAGWO_Final_Research_Project\04_RESULTS\QUICK_CANDIDATE\CG_50c084ab3540
+
+[measurement/IEEE123] condition 1/1, rep 1/1: M035_SNR040_K05_L01500_G04
+  IEEE123 M035_SNR040_K05_L01500_G04 rep001 S1S2=11 start 01/01 objective=0.00599513339 0.03s
+COMPLETE measurement / IEEE123
+        Stage         Network     Expected    Completed    Complete
+    _____________    _________    ________    _________    ________
+
+    "main"           "IEEE33"        1            1         true   
+    "main"           "IEEE69"        1            1         true   
+    "main"           "IEEE123"       1            1         true   
+    "ablation"       "IEEE33"        1            1         true   
+    "ablation"       "IEEE69"        1            1         true   
+    "measurement"    "IEEE33"        1            1         true   
+    "measurement"    "IEEE69"        1            1         true   
+    "measurement"    "IEEE123"       1            1         true   
+    "snr"            "IEEE33"        1            0         false  
+    "snr"            "IEEE69"        1            0         false  
+    "snr"            "IEEE123"       1            0         false  
+    "parameter"      "IEEE33"        1            0         false  
+    "parameter"      "IEEE123"       1            0         false  
+    "sourcecount"    "IEEE33"        1            0         false  
+    "lsr"            "IEEE33"        1            0         false  
+    "lsr"            "IEEE123"       1            0         false  
+
+Candidate records: 8/16; directory: D:\MCP测试\MCP_DAGWO_Final_Research_Project\04_RESULTS\QUICK_CANDIDATE\CG_50c084ab3540
+
+[snr/IEEE33] condition 1/1, rep 1/1: M020_SNR010_K05_L01500_G04
+  IEEE33 M020_SNR010_K05_L01500_G04 rep001 S1S2=11 start 01/01 objective=0.0806891522 0.02s
+COMPLETE snr / IEEE33
+        Stage         Network     Expected    Completed    Complete
+    _____________    _________    ________    _________    ________
+
+    "main"           "IEEE33"        1            1         true   
+    "main"           "IEEE69"        1            1         true   
+    "main"           "IEEE123"       1            1         true   
+    "ablation"       "IEEE33"        1            1         true   
+    "ablation"       "IEEE69"        1            1         true   
+    "measurement"    "IEEE33"        1            1         true   
+    "measurement"    "IEEE69"        1            1         true   
+    "measurement"    "IEEE123"       1            1         true   
+    "snr"            "IEEE33"        1            1         true   
+    "snr"            "IEEE69"        1            0         false  
+    "snr"            "IEEE123"       1            0         false  
+    "parameter"      "IEEE33"        1            0         false  
+    "parameter"      "IEEE123"       1            0         false  
+    "sourcecount"    "IEEE33"        1            0         false  
+    "lsr"            "IEEE33"        1            0         false  
+    "lsr"            "IEEE123"       1            0         false  
+
+Candidate records: 9/16; directory: D:\MCP测试\MCP_DAGWO_Final_Research_Project\04_RESULTS\QUICK_CANDIDATE\CG_50c084ab3540
+
+[snr/IEEE69] condition 1/1, rep 1/1: M035_SNR010_K05_L01500_G04
+  IEEE69 M035_SNR010_K05_L01500_G04 rep001 S1S2=11 start 01/01 objective=0.0846810055 0.03s
+COMPLETE snr / IEEE69
+        Stage         Network     Expected    Completed    Complete
+    _____________    _________    ________    _________    ________
+
+    "main"           "IEEE33"        1            1         true   
+    "main"           "IEEE69"        1            1         true   
+    "main"           "IEEE123"       1            1         true   
+    "ablation"       "IEEE33"        1            1         true   
+    "ablation"       "IEEE69"        1            1         true   
+    "measurement"    "IEEE33"        1            1         true   
+    "measurement"    "IEEE69"        1            1         true   
+    "measurement"    "IEEE123"       1            1         true   
+    "snr"            "IEEE33"        1            1         true   
+    "snr"            "IEEE69"        1            1         true   
+    "snr"            "IEEE123"       1            0         false  
+    "parameter"      "IEEE33"        1            0         false  
+    "parameter"      "IEEE123"       1            0         false  
+    "sourcecount"    "IEEE33"        1            0         false  
+    "lsr"            "IEEE33"        1            0         false  
+    "lsr"            "IEEE123"       1            0         false  
+
+Candidate records: 10/16; directory: D:\MCP测试\MCP_DAGWO_Final_Research_Project\04_RESULTS\QUICK_CANDIDATE\CG_50c084ab3540
+
+[snr/IEEE123] condition 1/1, rep 1/1: M055_SNR010_K05_L01500_G04
+  IEEE123 M055_SNR010_K05_L01500_G04 rep001 S1S2=11 start 01/01 objective=0.107576559 0.03s
+COMPLETE snr / IEEE123
+        Stage         Network     Expected    Completed    Complete
+    _____________    _________    ________    _________    ________
+
+    "main"           "IEEE33"        1            1         true   
+    "main"           "IEEE69"        1            1         true   
+    "main"           "IEEE123"       1            1         true   
+    "ablation"       "IEEE33"        1            1         true   
+    "ablation"       "IEEE69"        1            1         true   
+    "measurement"    "IEEE33"        1            1         true   
+    "measurement"    "IEEE69"        1            1         true   
+    "measurement"    "IEEE123"       1            1         true   
+    "snr"            "IEEE33"        1            1         true   
+    "snr"            "IEEE69"        1            1         true   
+    "snr"            "IEEE123"       1            1         true   
+    "parameter"      "IEEE33"        1            0         false  
+    "parameter"      "IEEE123"       1            0         false  
+    "sourcecount"    "IEEE33"        1            0         false  
+    "lsr"            "IEEE33"        1            0         false  
+    "lsr"            "IEEE123"       1            0         false  
+
+Candidate records: 11/16; directory: D:\MCP测试\MCP_DAGWO_Final_Research_Project\04_RESULTS\QUICK_CANDIDATE\CG_50c084ab3540
+
+[parameter/IEEE33] condition 1/1, rep 1/1: M014_SNR040_K05_L01500_G02
+  IEEE33 M014_SNR040_K05_L01500_G02 rep001 S1S2=11 start 01/01 objective=0.00861029148 0.02s
+COMPLETE parameter / IEEE33
+        Stage         Network     Expected    Completed    Complete
+    _____________    _________    ________    _________    ________
+
+    "main"           "IEEE33"        1            1         true   
+    "main"           "IEEE69"        1            1         true   
+    "main"           "IEEE123"       1            1         true   
+    "ablation"       "IEEE33"        1            1         true   
+    "ablation"       "IEEE69"        1            1         true   
+    "measurement"    "IEEE33"        1            1         true   
+    "measurement"    "IEEE69"        1            1         true   
+    "measurement"    "IEEE123"       1            1         true   
+    "snr"            "IEEE33"        1            1         true   
+    "snr"            "IEEE69"        1            1         true   
+    "snr"            "IEEE123"       1            1         true   
+    "parameter"      "IEEE33"        1            1         true   
+    "parameter"      "IEEE123"       1            0         false  
+    "sourcecount"    "IEEE33"        1            0         false  
+    "lsr"            "IEEE33"        1            0         false  
+    "lsr"            "IEEE123"       1            0         false  
+
+Candidate records: 12/16; directory: D:\MCP测试\MCP_DAGWO_Final_Research_Project\04_RESULTS\QUICK_CANDIDATE\CG_50c084ab3540
+
+[parameter/IEEE123] condition 1/1, rep 1/1: M055_SNR040_K05_L01500_G02
+  IEEE123 M055_SNR040_K05_L01500_G02 rep001 S1S2=11 start 01/01 objective=0.00260083727 0.03s
+COMPLETE parameter / IEEE123
+        Stage         Network     Expected    Completed    Complete
+    _____________    _________    ________    _________    ________
+
+    "main"           "IEEE33"        1            1         true   
+    "main"           "IEEE69"        1            1         true   
+    "main"           "IEEE123"       1            1         true   
+    "ablation"       "IEEE33"        1            1         true   
+    "ablation"       "IEEE69"        1            1         true   
+    "measurement"    "IEEE33"        1            1         true   
+    "measurement"    "IEEE69"        1            1         true   
+    "measurement"    "IEEE123"       1            1         true   
+    "snr"            "IEEE33"        1            1         true   
+    "snr"            "IEEE69"        1            1         true   
+    "snr"            "IEEE123"       1            1         true   
+    "parameter"      "IEEE33"        1            1         true   
+    "parameter"      "IEEE123"       1            1         true   
+    "sourcecount"    "IEEE33"        1            0         false  
+    "lsr"            "IEEE33"        1            0         false  
+    "lsr"            "IEEE123"       1            0         false  
+
+Candidate records: 13/16; directory: D:\MCP测试\MCP_DAGWO_Final_Research_Project\04_RESULTS\QUICK_CANDIDATE\CG_50c084ab3540
+
+[sourcecount/IEEE33] condition 1/1, rep 1/1: M020_SNR040_K01_L01500_G04
+  IEEE33 M020_SNR040_K01_L01500_G04 rep001 S1S2=11 start 01/01 objective=0.00687453512 0.03s
+COMPLETE sourcecount / IEEE33
+        Stage         Network     Expected    Completed    Complete
+    _____________    _________    ________    _________    ________
+
+    "main"           "IEEE33"        1            1         true   
+    "main"           "IEEE69"        1            1         true   
+    "main"           "IEEE123"       1            1         true   
+    "ablation"       "IEEE33"        1            1         true   
+    "ablation"       "IEEE69"        1            1         true   
+    "measurement"    "IEEE33"        1            1         true   
+    "measurement"    "IEEE69"        1            1         true   
+    "measurement"    "IEEE123"       1            1         true   
+    "snr"            "IEEE33"        1            1         true   
+    "snr"            "IEEE69"        1            1         true   
+    "snr"            "IEEE123"       1            1         true   
+    "parameter"      "IEEE33"        1            1         true   
+    "parameter"      "IEEE123"       1            1         true   
+    "sourcecount"    "IEEE33"        1            1         true   
+    "lsr"            "IEEE33"        1            0         false  
+    "lsr"            "IEEE123"       1            0         false  
+
+Candidate records: 14/16; directory: D:\MCP测试\MCP_DAGWO_Final_Research_Project\04_RESULTS\QUICK_CANDIDATE\CG_50c084ab3540
+
+[lsr/IEEE33] condition 1/1, rep 1/1: M014_SNR040_K05_L01500_G04
+COMPLETE lsr / IEEE33
+        Stage         Network     Expected    Completed    Complete
+    _____________    _________    ________    _________    ________
+
+    "main"           "IEEE33"        1            1         true   
+    "main"           "IEEE69"        1            1         true   
+    "main"           "IEEE123"       1            1         true   
+    "ablation"       "IEEE33"        1            1         true   
+    "ablation"       "IEEE69"        1            1         true   
+    "measurement"    "IEEE33"        1            1         true   
+    "measurement"    "IEEE69"        1            1         true   
+    "measurement"    "IEEE123"       1            1         true   
+    "snr"            "IEEE33"        1            1         true   
+    "snr"            "IEEE69"        1            1         true   
+    "snr"            "IEEE123"       1            1         true   
+    "parameter"      "IEEE33"        1            1         true   
+    "parameter"      "IEEE123"       1            1         true   
+    "sourcecount"    "IEEE33"        1            1         true   
+    "lsr"            "IEEE33"        1            1         true   
+    "lsr"            "IEEE123"       1            0         false  
+
+Candidate records: 15/16; directory: D:\MCP测试\MCP_DAGWO_Final_Research_Project\04_RESULTS\QUICK_CANDIDATE\CG_50c084ab3540
+
+[lsr/IEEE123] condition 1/1, rep 1/1: M055_SNR040_K05_L01500_G04
+COMPLETE lsr / IEEE123
+        Stage         Network     Expected    Completed    Complete
+    _____________    _________    ________    _________    ________
+
+    "main"           "IEEE33"        1            1         true   
+    "main"           "IEEE69"        1            1         true   
+    "main"           "IEEE123"       1            1         true   
+    "ablation"       "IEEE33"        1            1         true   
+    "ablation"       "IEEE69"        1            1         true   
+    "measurement"    "IEEE33"        1            1         true   
+    "measurement"    "IEEE69"        1            1         true   
+    "measurement"    "IEEE123"       1            1         true   
+    "snr"            "IEEE33"        1            1         true   
+    "snr"            "IEEE69"        1            1         true   
+    "snr"            "IEEE123"       1            1         true   
+    "parameter"      "IEEE33"        1            1         true   
+    "parameter"      "IEEE123"       1            1         true   
+    "sourcecount"    "IEEE33"        1            1         true   
+    "lsr"            "IEEE33"        1            1         true   
+    "lsr"            "IEEE123"       1            1         true   
+
+Candidate records: 16/16; directory: D:\MCP测试\MCP_DAGWO_Final_Research_Project\04_RESULTS\QUICK_CANDIDATE\CG_50c084ab3540
+        Stage         Network     Expected    Completed    Complete
+    _____________    _________    ________    _________    ________
+
+    "main"           "IEEE33"        1            1         true   
+    "main"           "IEEE69"        1            1         true   
+    "main"           "IEEE123"       1            1         true   
+    "ablation"       "IEEE33"        1            1         true   
+    "ablation"       "IEEE69"        1            1         true   
+    "measurement"    "IEEE33"        1            1         true   
+    "measurement"    "IEEE69"        1            1         true   
+    "measurement"    "IEEE123"       1            1         true   
+    "snr"            "IEEE33"        1            1         true   
+    "snr"            "IEEE69"        1            1         true   
+    "snr"            "IEEE123"       1            1         true   
+    "parameter"      "IEEE33"        1            1         true   
+    "parameter"      "IEEE123"       1            1         true   
+    "sourcecount"    "IEEE33"        1            1         true   
+    "lsr"            "IEEE33"        1            1         true   
+    "lsr"            "IEEE123"       1            1         true   
+
+Candidate records: 16/16; directory: D:\MCP测试\MCP_DAGWO_Final_Research_Project\04_RESULTS\QUICK_CANDIDATE\CG_50c084ab3540
+ALL CANDIDATE EXPERIMENTS COMPLETE. Original FORMAL has not been replaced.

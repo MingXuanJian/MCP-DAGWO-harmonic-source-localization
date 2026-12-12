@@ -1,0 +1,58 @@
+\begingroup
+\small
+\setlength{\tabcolsep}{2pt}
+\renewcommand{\arraystretch}{1.12}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{20mm}>{\raggedright\arraybackslash}p{28mm}>{\raggedright\arraybackslash}p{36mm}>{\raggedright\arraybackslash}p{29mm}>{\raggedright\arraybackslash}p{40mm}@{}}
+\caption{main: complete condition-by-method results}\label{tab:resultA1}\\
+\toprule
+Network & Condition & Method & Precision (\%) & Current MSE (A$^2$) \\
+\midrule
+\endfirsthead
+\multicolumn{5}{l}{\tablename\ \thetable\ (continued)}\\
+\toprule
+Network & Condition & Method & Precision (\%) & Current MSE (A$^2$) \\
+\midrule
+\endhead
+\midrule
+\multicolumn{5}{r}{Continued on next page}\\
+\endfoot
+\bottomrule
+\endlastfoot
+IEEE33 & M=14, K=5 & MCP-DAGWO & 82.00 $\pm$ 13.24 & $5.2467\!\times\!10^{-2}$ $\pm$ $4.376\!\times\!10^{-2}$ \\
+IEEE33 & M=14, K=5 & MCP-DAGWO-raw & 73.33 $\pm$ 14.22 & $8.6135\!\times\!10^{-2}$ $\pm$ $6.253\!\times\!10^{-2}$ \\
+IEEE33 & M=14, K=5 & GWO-MCP & 81.33 $\pm$ 12.79 & $5.3258\!\times\!10^{-2}$ $\pm$ $4.435\!\times\!10^{-2}$ \\
+IEEE33 & M=14, K=5 & OMP & 50.67 $\pm$ 10.15 & $1.3919\!\times\!10^{-1}$ $\pm$ $4.084\!\times\!10^{-2}$ \\
+IEEE33 & M=14, K=5 & FISTA-LASSO & 85.33 $\pm$ 9.00 & $3.1443\!\times\!10^{-1}$ $\pm$ $3.928\!\times\!10^{-1}$ \\
+IEEE33 & M=14, K=5 & Elastic-Net & 80.67 $\pm$ 6.40 & $4.5599\!\times\!10^{-1}$ $\pm$ $4.121\!\times\!10^{-1}$ \\
+IEEE33 & M=14, K=5 & PSO-MCP & 43.33 $\pm$ 11.84 & $4.5469\!\times\!10^{-1}$ $\pm$ $4.935\!\times\!10^{-1}$ \\
+IEEE33 & M=14, K=5 & Ridge & 47.33 $\pm$ 20.67 & $1.0855\!\times\!10^{1}$ $\pm$ $3.227\!\times\!10^{1}$ \\
+IEEE33 & M=14, K=5 & LS & 24.67 $\pm$ 16.34 & $7.0615\!\times\!10^{0}$ $\pm$ $9.835\!\times\!10^{0}$ \\
+IEEE33 & M=20, K=5 & MCP-DAGWO & 94.67 $\pm$ 9.00 & $1.4999\!\times\!10^{-2}$ $\pm$ $1.967\!\times\!10^{-2}$ \\
+IEEE33 & M=20, K=5 & MCP-DAGWO-raw & 81.33 $\pm$ 9.00 & $5.5765\!\times\!10^{-2}$ $\pm$ $4.001\!\times\!10^{-2}$ \\
+IEEE33 & M=20, K=5 & GWO-MCP & 86.00 $\pm$ 9.32 & $3.6884\!\times\!10^{-2}$ $\pm$ $2.635\!\times\!10^{-2}$ \\
+IEEE33 & M=20, K=5 & OMP & 44.67 $\pm$ 8.60 & $1.6754\!\times\!10^{-1}$ $\pm$ $3.588\!\times\!10^{-2}$ \\
+IEEE33 & M=20, K=5 & FISTA-LASSO & 100.00 $\pm$ 0.00 & $3.5989\!\times\!10^{-3}$ $\pm$ $3.658\!\times\!10^{-3}$ \\
+IEEE33 & M=20, K=5 & Elastic-Net & 100.00 $\pm$ 0.00 & $3.5989\!\times\!10^{-3}$ $\pm$ $3.658\!\times\!10^{-3}$ \\
+IEEE33 & M=20, K=5 & PSO-MCP & 40.67 $\pm$ 13.37 & $2.3154\!\times\!10^{-1}$ $\pm$ $8.155\!\times\!10^{-2}$ \\
+IEEE33 & M=20, K=5 & Ridge & 66.67 $\pm$ 23.09 & $2.4876\!\times\!10^{1}$ $\pm$ $1.277\!\times\!10^{2}$ \\
+IEEE33 & M=20, K=5 & LS & 10.00 $\pm$ 10.17 & $1.6440\!\times\!10^{1}$ $\pm$ $1.582\!\times\!10^{1}$ \\
+IEEE69 & M=35, K=5 & MCP-DAGWO & 75.33 $\pm$ 16.34 & $3.6336\!\times\!10^{-2}$ $\pm$ $2.392\!\times\!10^{-2}$ \\
+IEEE69 & M=35, K=5 & MCP-DAGWO-raw & 54.00 $\pm$ 16.73 & $1.0855\!\times\!10^{-1}$ $\pm$ $6.296\!\times\!10^{-2}$ \\
+IEEE69 & M=35, K=5 & GWO-MCP & 44.67 $\pm$ 19.43 & $4.7717\!\times\!10^{1}$ $\pm$ $1.545\!\times\!10^{2}$ \\
+IEEE69 & M=35, K=5 & OMP & 59.33 $\pm$ 3.65 & $5.3190\!\times\!10^{-2}$ $\pm$ $5.443\!\times\!10^{-3}$ \\
+IEEE69 & M=35, K=5 & FISTA-LASSO & 59.33 $\pm$ 3.65 & $1.5476\!\times\!10^{0}$ $\pm$ $1.345\!\times\!10^{0}$ \\
+IEEE69 & M=35, K=5 & Elastic-Net & 58.67 $\pm$ 5.07 & $5.0492\!\times\!10^{1}$ $\pm$ $2.677\!\times\!10^{2}$ \\
+IEEE69 & M=35, K=5 & PSO-MCP & 0.00 $\pm$ 0.00 & $7.5254\!\times\!10^{3}$ $\pm$ $5.737\!\times\!10^{2}$ \\
+IEEE69 & M=35, K=5 & Ridge & 27.33 $\pm$ 13.37 & $1.3503\!\times\!10^{3}$ $\pm$ $4.312\!\times\!10^{3}$ \\
+IEEE69 & M=35, K=5 & LS & 0.00 $\pm$ 0.00 & $2.9079\!\times\!10^{4}$ $\pm$ $3.252\!\times\!10^{4}$ \\
+125-bus eq. & M=55, K=5 & MCP-DAGWO & 88.00 $\pm$ 12.43 & $9.8446\!\times\!10^{-3}$ $\pm$ $1.022\!\times\!10^{-2}$ \\
+125-bus eq. & M=55, K=5 & MCP-DAGWO-raw & 86.00 $\pm$ 14.04 & $1.1667\!\times\!10^{-2}$ $\pm$ $1.209\!\times\!10^{-2}$ \\
+125-bus eq. & M=55, K=5 & GWO-MCP & 63.33 $\pm$ 18.26 & $3.0358\!\times\!10^{-2}$ $\pm$ $1.535\!\times\!10^{-2}$ \\
+125-bus eq. & M=55, K=5 & OMP & 68.00 $\pm$ 14.48 & $3.3695\!\times\!10^{-2}$ $\pm$ $1.852\!\times\!10^{-2}$ \\
+125-bus eq. & M=55, K=5 & FISTA-LASSO & 73.33 $\pm$ 12.13 & $3.1968\!\times\!10^{-1}$ $\pm$ $8.265\!\times\!10^{-1}$ \\
+125-bus eq. & M=55, K=5 & Elastic-Net & 67.33 $\pm$ 9.80 & $3.3180\!\times\!10^{-1}$ $\pm$ $7.453\!\times\!10^{-1}$ \\
+125-bus eq. & M=55, K=5 & PSO-MCP & 0.00 $\pm$ 0.00 & $2.0573\!\times\!10^{-1}$ $\pm$ $3.330\!\times\!10^{-3}$ \\
+125-bus eq. & M=55, K=5 & Ridge & 71.33 $\pm$ 10.08 & $9.7896\!\times\!10^{-2}$ $\pm$ $8.615\!\times\!10^{-2}$ \\
+125-bus eq. & M=55, K=5 & LS & 3.33 $\pm$ 7.58 & $1.8854\!\times\!10^{0}$ $\pm$ $4.679\!\times\!10^{0}$ \\
+\end{longtable}
+\endgroup

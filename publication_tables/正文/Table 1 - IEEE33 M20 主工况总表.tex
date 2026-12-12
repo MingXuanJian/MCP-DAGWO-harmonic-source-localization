@@ -1,0 +1,31 @@
+\begingroup
+\small
+\setlength{\tabcolsep}{2pt}
+\renewcommand{\arraystretch}{1.12}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{39mm}>{\raggedright\arraybackslash}p{40mm}>{\raggedright\arraybackslash}p{70mm}@{}}
+\caption{IEEE33, M=20, SNR=40 dB, K=5: main comparison}\label{tab:result1}\\
+\toprule
+Method & Precision (\%) & Current MSE (A$^2$) \\
+\midrule
+\endfirsthead
+\multicolumn{3}{l}{\tablename\ \thetable\ (continued)}\\
+\toprule
+Method & Precision (\%) & Current MSE (A$^2$) \\
+\midrule
+\endhead
+\midrule
+\multicolumn{3}{r}{Continued on next page}\\
+\endfoot
+\bottomrule
+\endlastfoot
+MCP-DAGWO & 94.67 $\pm$ 9.00 & $1.4999\!\times\!10^{-2}$ $\pm$ $1.967\!\times\!10^{-2}$ \\
+MCP-DAGWO-raw & 81.33 $\pm$ 9.00 & $5.5765\!\times\!10^{-2}$ $\pm$ $4.001\!\times\!10^{-2}$ \\
+GWO-MCP & 86.00 $\pm$ 9.32 & $3.6884\!\times\!10^{-2}$ $\pm$ $2.635\!\times\!10^{-2}$ \\
+OMP & 44.67 $\pm$ 8.60 & $1.6754\!\times\!10^{-1}$ $\pm$ $3.588\!\times\!10^{-2}$ \\
+FISTA-LASSO & 100.00 $\pm$ 0.00 & $3.5989\!\times\!10^{-3}$ $\pm$ $3.658\!\times\!10^{-3}$ \\
+Elastic-Net & 100.00 $\pm$ 0.00 & $3.5989\!\times\!10^{-3}$ $\pm$ $3.658\!\times\!10^{-3}$ \\
+PSO-MCP & 40.67 $\pm$ 13.37 & $2.3154\!\times\!10^{-1}$ $\pm$ $8.155\!\times\!10^{-2}$ \\
+Ridge & 66.67 $\pm$ 23.09 & $2.4876\!\times\!10^{1}$ $\pm$ $1.277\!\times\!10^{2}$ \\
+LS & 10.00 $\pm$ 10.17 & $1.6440\!\times\!10^{1}$ $\pm$ $1.582\!\times\!10^{1}$ \\
+\end{longtable}
+\endgroup

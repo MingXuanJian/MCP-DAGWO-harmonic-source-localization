@@ -4,11 +4,14 @@ Thumbs.db
 desktop.ini
 
 # Local logs and temporary files
-*.log
 *.tmp
 *.bak
 *.asv
+__pycache__/
 
-# MATLAB binary/intermediate outputs
-*.mat
-*.fig
+# Complete original MAT records and run log are published as Release assets.
+/04_RESULTS/FORMAL/**/*.mat
+/04_RESULTS/FORMAL/*.log
+/.data-downloads/
+/04_RESULTS/FORMAL_CANDIDATE/
+/04_RESULTS/QUICK_CANDIDATE/
