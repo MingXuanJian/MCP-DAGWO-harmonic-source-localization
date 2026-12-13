@@ -1,0 +1,45 @@
+{
+  "release": "formal-c036317b0d58",
+  "frozen_fingerprint": "c036317b0d58a86bbd3cda566cb04143e1b8745a03d70719a4d2571a5e8288d3",
+  "table_rows": {
+    "A1": 36,
+    "A2": 10,
+    "A3": 4,
+    "A4": 8
+  },
+  "source_files": [
+    {
+      "path": "publication_tables/附录/Table A1 - 主工况完整比较.csv",
+      "sha256": "e7e4c5faa22506266969e6c8fd0bdf3383fbd8202e0592f3325d5e92bee5f4c3"
+    },
+    {
+      "path": "publication_tables/附录/Table A2 - 五组策略完整比较.csv",
+      "sha256": "ec732575360345271231178a2f745ad0e4ab13f5d8c270eb2edb890da5170c45"
+    },
+    {
+      "path": "publication_tables/完整统计/RawFull_全部配对差值.csv",
+      "sha256": "260c8809f56ddc94432b471db0c04237dbd5346723605bbad94badeebcac658d"
+    },
+    {
+      "path": "publication_tables/完整统计/main_完整统计.csv",
+      "sha256": "d9430b88d128fb2d49b41f1376c79f5ab3c7b66630f3244d0f5578a45fee2c40"
+    },
+    {
+      "path": "publication_tables/完整统计/ablation_完整统计.csv",
+      "sha256": "3283a9a2d6aff0388f63772cfbfd44c875f342124c47672c103e48dc3a4b168a"
+    },
+    {
+      "path": "publication_tables/附录/Table A12 - 运行时间与完整支撑恢复.csv",
+      "sha256": "57017a52f8e92656c2eb8d094b97e00d99b023e844338564c83df2d861e970d2"
+    }
+  ],
+  "existing_bootstrap_and_Wilson_intervals_reused": true,
+  "formal_files_changed": false,
+  "strategy_names": {
+    "000": "Base",
+    "100": "Base-FWRG",
+    "010": "Base-MSER",
+    "001": "Base-LSR",
+    "111": "MCP-DAGWO"
+  }
+}

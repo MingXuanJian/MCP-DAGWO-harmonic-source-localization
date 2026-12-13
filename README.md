@@ -31,7 +31,7 @@ python scripts/verify_repository.py --require-full-data
 
 Allow about 12 GB free space for the 5.68 GB download and extracted files. Alternatively, download every ZIP asset and extract them into the repository root. Existing CSV/JSON files are identical copies of archive members. `data/raw_files_manifest.csv` checks every original file; `data/SHA256SUMS.txt` checks each archive.
 
-`raw.csv` is the original per-method, per-input numeric export. MAT records retain input measurements, reference currents for evaluation, solver outputs, and search information. Aggregated and formatted results are under `publication_tables/`. See [publication layout](docs/publication_layout.md) for the current manuscript numbering and appendix placement; original table filenames retain their stable working numbers.
+`raw.csv` is the original per-method, per-input numeric export. MAT records retain input measurements, reference currents for evaluation, solver outputs, and search information. Aggregated and formatted results are under `publication_tables/`. See [publication layout](docs/publication_layout.md) for the current manuscript numbering and appendix placement; original table filenames retain their stable working numbers. The current [Appendix A/B and complete-results index](publication_tables/manuscript_20261213_appendix_AB/README.md) links the four compact appendix tables to all 19 complete datasets and full-precision trial statistics.
 
 ## Reproduce the experiments
 

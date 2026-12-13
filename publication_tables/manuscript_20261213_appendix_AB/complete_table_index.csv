@@ -1,0 +1,20 @@
+﻿Data_ID,Former_table_ID,Content,Data_rows,Current_location,Repository_path,SHA256
+D01,A1,主工况完整比较,36,附录A 表A1,publication_tables/附录/Table A1 - 主工况完整比较.csv,e7e4c5faa22506266969e6c8fd0bdf3383fbd8202e0592f3325d5e92bee5f4c3
+D02,A2,五组策略完整比较,10,附录A 表A2,publication_tables/附录/Table A2 - 五组策略完整比较.csv,ec732575360345271231178a2f745ad0e4ab13f5d8c270eb2edb890da5170c45
+D03,A3,IEEE33测点扫描,45,完整表保留于仓库,publication_tables/附录/Table A3 - 量测数量完整比较 IEEE33.csv,8289e7af5c614b8d5ba0479a7e0b55362263f398635f2f461beeda54ebb06d8a
+D04,A4,IEEE69测点扫描,45,完整表保留于仓库,publication_tables/附录/Table A4 - 量测数量完整比较 IEEE69.csv,a8e1556a791e820edb9f52ff9ab04c271564ad79085dd44cdcde4ceb781ddcab
+D05,A5,125母线测点扫描,36,完整表保留于仓库,publication_tables/附录/Table A5 - 量测数量完整比较 125-bus eq.csv,5adcb660df602246e770c402e774220b7eb75ce35dfeba224d3b4f3f3c0a5eee
+D06,A6,IEEE33信噪比扫描,54,完整表保留于仓库,publication_tables/附录/Table A6 - 信噪比完整比较 IEEE33.csv,a87bda90a1a8dd62f95446f0783520d2c7793666d807a75a83eef40b29c010db
+D07,A7,IEEE69信噪比扫描,54,完整表保留于仓库,publication_tables/附录/Table A7 - 信噪比完整比较 IEEE69.csv,4b26632f4e73d90fbb07e9cfe0bd7688dabe42417bb356118981839126e8229f
+D08,A8,125母线信噪比扫描,54,完整表保留于仓库,publication_tables/附录/Table A8 - 信噪比完整比较 125-bus eq.csv,e38e953220d5d6d4495ac20df63b463e1d4299f5f5c3fd174feafdf69df330af
+D09,A9,已知源数扫描,90,完整表保留于仓库,publication_tables/附录/Table A9 - 已知源数完整比较.csv,780665de683e8d602a737077935aca0e02f03e4f6a49438566a71766e52c6212
+D10,A10,IEEE33 MCP参数网格,36,完整表保留于仓库,publication_tables/附录/Table A10 - 参数网格完整比较 IEEE33.csv,012df9439b126a4d5da70324766b575f1138a02d13c177edc6f8c8fe963e7f68
+D11,A11,125母线MCP参数网格,36,完整表保留于仓库,publication_tables/附录/Table A11 - 参数网格完整比较 125-bus eq.csv,fd9c823d2e8a35a1dc5d9e7e07e6e5016486627853bd09a3bfaa636bc37dbd19
+D12,A12,全部方法运行时间与完全恢复,36,Raw/Full主工况节选见附录B 表A4；全部方法留仓库,publication_tables/附录/Table A12 - 运行时间与完整支撑恢复.csv,57017a52f8e92656c2eb8d094b97e00d99b023e844338564c83df2d861e970d2
+D13,A13,IEEE33候选规则比较,3,完整表保留于仓库,publication_tables/附录/Table A13 - 候选规则辅助比较 IEEE33.csv,675070f6fcc80477b79b1d82b42b71ec8bb2034d761541aa645717b55d62319c
+D14,A14,125母线候选规则比较,3,完整表保留于仓库,publication_tables/附录/Table A14 - 候选规则辅助比较 125-bus eq.csv,76ad9bb3c16f5b354b5a1bf3ea4b2d1ef1b1de35ec62f6f1255be0dd467dfddd
+D15,A15,全部Raw—Full配对差值,164,主工况配对区间节选见附录B 表A3；完整配对留仓库,publication_tables/附录/Table A15 - 全部Raw至Full配对差值.csv,ad0355e3dab350ddfc49a54fb0515e18f79b79c3b840c45f0ab728ee296468fd
+D16,A16,主工况Raw与Full均值汇总,4,主工况均值已包含于附录A 表A1；仓库保留便捷汇总,publication_tables/manuscript_20261212/Table_A16.csv,363ca49e321124c59b495b2d1e51fcb8c3531827b96c1472882dd5bb450f8f88
+D17,A17,测点扫描等权汇总,27,完整表保留于仓库,publication_tables/manuscript_20261212/Table_A17.csv,a751639d0f98ba6916c37308951b5b20cca963b45b3d7dc6adede01c7135356e
+D18,A18,SNR扫描等权汇总,27,完整表保留于仓库,publication_tables/manuscript_20261212/Table_A18.csv,e4e691b39cebe33bd4c0a61c9aeeddf106b1930f54066feada2b10305f8340f4
+D19,A19,已知源数扫描等权汇总,9,完整表保留于仓库,publication_tables/manuscript_20261212/Table_A19.csv,1a630ff64e532f9190b14b979a05a298960b161f4934bddb37181df948209a52
